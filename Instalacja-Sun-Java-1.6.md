@@ -1,4 +1,3 @@
-
 - sprawdzenie czy mamy zainstwalowane (tylko openjdk):
 
 tomek@tomek-ThinkPad-T400:/$ ls /usr/lib/jvm/
@@ -17,8 +16,8 @@ deb http://ftp.us.debian.org/debian/ squeeze main non-free
 
 - sudo apt-get install sun-java6-jdk
 
-#- sudo vi /etc/environment 
-#JAVA_HOME=/usr/lib/jvm/java-6-sun-1.6.0.26
+- sudo vi /etc/environment 
+JAVA_HOME=/usr/lib/jvm/java-6-sun-1.6.0.26
 
 -  vim ~/.bash_profile 
 
@@ -29,6 +28,7 @@ export PATH=$PATH:/usr/lib/jvm/java-6-sun-1.6.0.26/bin
 
 tomek@tomek-ThinkPad-T400:/$ echo $JAVA_HOME
 /usr/lib/jvm/java-6-sun-1.6.0.26/bin/java
+
 tomek@tomek-ThinkPad-T400:/$ echo $PATH
 /usr/lib/lightdm/lightdm:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/lib/jvm/java-6-sun-1.6.0.26/bin
 
