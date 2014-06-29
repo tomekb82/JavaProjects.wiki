@@ -17,3 +17,5 @@ Installing PostgreSQL Database
  
 4. Restart the PostgreSQL database to let the changes take effect:	
     `sudo /etc/init.d/postgresql restart`
+
+5. Run client: `pgadmin3`
