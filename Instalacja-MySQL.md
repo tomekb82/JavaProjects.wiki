@@ -37,12 +37,8 @@ from here on you can create table,insert into table and peroform other mysql act
 Nadawanie uprawnien do bazy danych dla konkretnego uzytkownika
 
 `mysql> USE ticketsystem;`
-`Reading table information for completion of table and column names`
-`You can turn off this feature to get a quicker startup with -A`
 
-`Database changed`
 `mysql> CREATE USER 'jboss'@'localhost' IDENTIFIED BY 'jboss';`
-`Query OK, 0 rows affected (0.00 sec)`
 
 `mysql> GRANT ALL PRIVILEGES ON ticketsystem.* TO 'jboss'@'localhost' WITH GRANT OPTION;`
-`Query OK, 0 rows affected (0.00 sec)`
+
