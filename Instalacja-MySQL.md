@@ -17,14 +17,18 @@
 Using Mysql
 4. when mysql is installed, you can start it by running:
 
- mysql -u root -p
+ `mysql -u root -p`
 
 the command prompt will change now to mysql>
 
 5. to create database use:
-    create database databasename;
+    `create database databasename;`
 6. to use database use:
-    use databasename;
+   ` use databasename;`
 
 from here on you can create table,insert into table and peroform other mysql actions
+
+7 Run client:
+
+`$ mysql-workbench`
 
