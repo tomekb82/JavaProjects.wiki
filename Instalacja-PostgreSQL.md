@@ -8,8 +8,11 @@ Installing PostgreSQL Database
 
 3. You are now working as the PostgreSQL user. Now, let’s change your database password to be more robust. In this example, I’m setting the password as “s0meth1ng”:
     `$: psql -d postgres -U postgres`
+
     `psql (9.1.3) Type "help" for help.`
+
     `postgres=# alter user postgres with password 's0meth1ng'; ALTER ROLE`
+
     `postgres=# q`
  
 4. Restart the PostgreSQL database to let the changes take effect:	
