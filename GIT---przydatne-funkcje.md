@@ -44,6 +44,32 @@
 - przywrócenie usuniętego pliku:
 `$ git checkout HEAD ProcessTest.java`
 
+`$ git clone https://tomekbelina@<...>.git`
+
+`$ git checkout -b tomekb`
+
+`$ git difftool .`
+
+dodaj tylko zmodyfikowane pliki:
+`$git add -u`
+
+`$ git checkout master`
+
+- ważne (!)
+`$ git pull`
+
+- zmiana branch'y
+`git checkout tomekb`
+`git checkout master`
+
+- mergowanie
+`git merge tomekb`
+
+
+
+
+
+
 
 -----------------------------------------------------
 
