@@ -41,6 +41,8 @@
 - różnice miedzy dwoma branchami
 `git diff branch_1..branch_2`
 
+- przywrócenie usuniętego pliku:
+`$ git checkout HEAD ProcessTest.java`
 
 
 -----------------------------------------------------
