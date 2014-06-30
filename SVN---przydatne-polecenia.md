@@ -1,35 +1,38 @@
+- checkout/update:
 
+    `svn co http://svn.server.com/svn/project_repo`
 
-    checkout/update:
+   ` svn update`
 
-    svn co http://svn.server.com/svn/project_repo
-    svn update
+- podstawowe komenty (statusy)
 
-    podstawowe komenty (statusy)
+    `svn info`
 
-    svn info
-    svn status
-    svn log
+   ` svn status`
 
-    dodawanie wszystkich plików w katalogu
+    `svn log`
 
-    svn add pliki
-    svn add --force ./*
+- dodawanie wszystkich plików w katalogu
 
-    komitowanie
+    `svn add pliki`
 
-    svn commit -m'komentarz' pliki
-    svn commit -m "opis komitu" 
+    `svn add --force ./*`
 
-    przeglądanie różnic:
+ - komitowanie
 
-    svn diff
+    `svn commit -m'komentarz' pliki`
 
-    wyświetl zmienione pliki:
+    `svn commit -m "opis komitu" `
 
-    svn st | grep ^M
+ - przeglądanie różnic:
 
-    rozwiązywanie konfliktów
+    `svn diff`
 
-    svn resolve --accept=working README
+- wyświetl zmienione pliki:
+
+    `svn st | grep ^M`
+
+ - rozwiązywanie konfliktów
+
+    `svn resolve --accept=working README`
 
