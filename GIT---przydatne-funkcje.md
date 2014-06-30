@@ -1,3 +1,65 @@
+- sprawdzenie różnic:
+`$ git status .`
+
+- komitowanie:
+`$ git commit -m "opis zmiany"`
+
+- sprawdzenie branch'y:
+`$ git branch`
+
+- cofnięcie zmian:   
+`$ git checkout <file>`
+
+- sprawdzenie lokalnych roznic
+`$ git difftool <file>`
+
+- tworzenie branch'y
+`$git checkout -b <branch>`
+
+- pobranie zmian
+`$ git log -n 2`
+
+- wyswietlenie 2 ostatnich zmian szczegolowych
+`$ git log -p -2`
+
+- wyświetlanie zmian
+`git log --pretty=format:"%h - %an, %ar : %s"`
+
+- wyświetlenie informacji o konkretnym commicie
+`$ git show bb0f1fa`
+
+- różnice miedzy commitami (patch):
+
+`git diff 0da94be  59ff30c > my.patch`
+
+`git apply my.patch`
+
+`[to samo fajniej z wykorzystaniem difftool]`
+
+`$ git difftool bb0f1fa 2c8f290`
+
+- różnice miedzy dwoma branchami
+`git diff branch_1..branch_2`
+
+
+
+-----------------------------------------------------
+
+- git -> vimdiff
+
+$ git config --global diff.tool vimdiff
+$ git config --global merge.tool vimdiff
+$ git config --global difftool.prompt false
+$ git config --global diff.tool vimdiff
+$ git config --global difftool.prompt false
+$ git config --global alias.d difftool
+$ git config --global color.ui true
+
+$ git log --stat
+$ git log --pretty=format:"%h - %an, %ar : %s"
+
+
+
 
 
 Dodaj remote'a
