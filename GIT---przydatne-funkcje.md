@@ -7,6 +7,9 @@
 - sprawdzenie branch'y:
 `$ git branch`
 
+- przejscie do konkretnego komitu:
+`git checkout <hash>`
+
 - cofnięcie zmian:   
 `$ git checkout <file>`
 
