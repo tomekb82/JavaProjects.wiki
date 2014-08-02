@@ -69,8 +69,10 @@ dodaj tylko zmodyfikowane pliki:
 `git merge tomekb`
 
 - Error: Untracked working tree file ‘xxxxx’ would be overwritten by merge.
-    $ git fetch --all
-    $ sudo git reset --hard origin/nazwaBrancha_tomekb 
+
+    `$ git fetch --all`
+
+   ` $ sudo git reset --hard origin/nazwaBrancha_tomekb `
 
 
 -------------------------------------------------------
