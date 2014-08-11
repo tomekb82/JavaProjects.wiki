@@ -11,9 +11,9 @@ Installing PostgreSQL Database
 
     `psql (9.1.3) Type "help" for help.`
 
-    `postgres=# alter user postgres with password 's0meth1ng'; ALTER ROLE`
+    `postgres=# alter user postgres with password 's0meth1ng'; `
 
-    `postgres=# q`
+    `postgres=# \q`
  
 4. Restart the PostgreSQL database to let the changes take effect:	
     `sudo /etc/init.d/postgresql restart`
