@@ -1,6 +1,9 @@
 - sprawdzenie różnic:
 `$ git status .`
 
+- powrót do starego komita:
+    git checkout e8777d8a3
+
 - komitowanie:
 `$ git commit -m "opis zmiany"`
 
