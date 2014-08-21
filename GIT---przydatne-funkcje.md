@@ -18,8 +18,11 @@
 	../dir1/file2
 Please move or remove them before you can switch branches.
 Aborting
+
 $ sudo rm -r dir1
-$ git checkout branch_tomekb 
+
+$ git checkout branch_tomekb
+ 
 Switched to branch 'branch_tomekb'
 
 - cofnięcie zmian:   
