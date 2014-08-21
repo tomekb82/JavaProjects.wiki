@@ -13,6 +13,15 @@
 - przejscie do konkretnego komitu:
 `git checkout <hash>`
 
+ - error: The following untracked working tree files would be overwritten by checkout:
+	.../dir1/file1
+	../dir1/file2
+Please move or remove them before you can switch branches.
+Aborting
+$ sudo rm -r dir1
+$ git checkout branch_tomekb 
+Switched to branch 'branch_tomekb'
+
 - cofnięcie zmian:   
 `$ git checkout <file>`
 
