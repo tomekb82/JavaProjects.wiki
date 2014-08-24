@@ -1,3 +1,5 @@
+http://johnjianfang.blogspot.com/2011/04/freetds-linux-client-for-ms-sql-server.html
+
 - install
 
     sudo apt-get install freetds
