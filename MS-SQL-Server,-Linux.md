@@ -40,6 +40,9 @@ tsql -S MSSQL1 -U 'NTDomain\jfang' -D databaseName
 $ tsql -S qualent -U 'sa' -D DATABASENAME
 1> select * from Users;
 2> go
+
+sqsh -S1.2.3.4 -Ppasswd -Uuser -DdatabaseName
+select top 1 * from tableName 
 ===================================================================
 
 - install
