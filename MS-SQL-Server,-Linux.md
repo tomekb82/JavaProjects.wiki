@@ -37,6 +37,9 @@ registered in /usr/local/freetds/etc/freetds.conf, you can use
 
 tsql -S MSSQL1 -U 'NTDomain\jfang' -D databaseName 
 
+$ tsql -S qualent -U 'sa' -D DATABASENAME
+1> select * from Users;
+2> go
 ===================================================================
 
 - install
