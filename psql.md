@@ -1,3 +1,6 @@
+
+$ sudo su - postgres
+
 - logowanie do konkretnej b.d.
 
 $ psql -U postgres -d lportal
@@ -10,7 +13,7 @@ $ psql -U postgres -d lportal
 
 - tworzenie nowej b.d.
 
-$ sudo su - postgres
+
 
 $ psql -U postgres
 
