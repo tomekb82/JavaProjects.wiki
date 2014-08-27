@@ -9,3 +9,11 @@
     SimpleDateFormat sdf = new SimpleDateFormat("yyyy MMM dd HH:mm:ss");
     Calendar calendar = new GregorianCalendar(2013,0,31);
     System.out.println(sdf.format(calendar.getTime()));
+
+
+Convert String to Date.
+
+	SimpleDateFormat sdf = new SimpleDateFormat("dd-M-yyyy hh:mm:ss");
+	String dateInString = "31-08-1982 10:20:56";
+	Date date = sdf.parse(dateInString);
+	System.out.println(date); //Tue Aug 31 10:20:56 SGT 1982
