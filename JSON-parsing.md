@@ -1,3 +1,6 @@
+
+json formatter: http://jsonformatter.curiousconcept.com/
+
 JSONObject obj = new JSONObject();
 
 	obj.put("name", "mkyong.com");
