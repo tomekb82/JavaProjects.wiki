@@ -1,4 +1,4 @@
-configure Tomcat to support SSL or https
+# configure Tomcat to support SSL or https
 
 1. Generate Keystore
 
