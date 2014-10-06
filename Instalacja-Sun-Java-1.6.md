@@ -38,3 +38,7 @@ tomek@tomek-ThinkPad-T400:/$ echo $PATH
 
 /usr/lib/lightdm/lightdm:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/lib/jvm/java-6-sun-1.6.0.26/bin
 
+
+
+$ sudo update-alternatives --remove "java" /usr/lib/jvm/java-6-openjdk-i386/jre/bin/java
+$ update-alternatives --config java 
