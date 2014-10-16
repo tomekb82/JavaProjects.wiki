@@ -24,7 +24,13 @@ JAVA_HOME=/usr/lib/jvm/java-6-sun-1.6.0.26
 
 -  vim ~/.bash_profile 
 
-export JAVA_HOME=/usr/lib/jvm/java-6-sun-1.6.0.26/bin/java
+tomekb@tomekb-Vostro-3500:~$ mcedit .profile
+
+tomekb@tomekb-Vostro-3500:~$ mcedit .bashrc
+
+tomekb@tomekb-Vostro-3500:~$ vim .bashrc
+tomekb@tomekb-Vostro-3500:~$ vim .bash_profile 
+export JAVA_HOME=/usr/lib/jvm/java-6-sun-1
 
 export PATH=$PATH:/usr/lib/jvm/java-6-sun-1.6.0.26/bin
 
