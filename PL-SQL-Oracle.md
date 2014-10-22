@@ -1,0 +1,1 @@
+http://andrzejklusiewicz.blogspot.com/2010/11/kurs-oracle-plsql.html
