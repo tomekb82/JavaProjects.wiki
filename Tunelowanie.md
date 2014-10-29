@@ -10,3 +10,10 @@ przegladarka: localhost:8888
 
 ssh -N -L \*:1433:192.168.132.121:1433 bob@5.4.2.1
 ssh -N -L \*:8000:5.4.2.1:11223 bob@5.4.2.1     ----> debug tomcat (sprawdzenie: telnet localhost 8000)
+
+**- tunelowanie z domeną:**
+ssh -N -L \*:1299:moja.domena.net:80 bob@5.4.2.1
+
+$ cat vim /etc/hosts
+...
+192.111.112.12  moja.domena.net
