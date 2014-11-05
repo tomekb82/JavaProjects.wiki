@@ -1,4 +1,3 @@
-
 Installing Yeoman (Grunt, Bower and Yo) on Ubuntu
 
 Yeo­man is a catch-all phrase (at this time) for Grunt (automa­tion), Bower (pack­age man­ager) and Yo (scaffolder).
@@ -51,3 +50,18 @@ As noted above, the com­mand to install Yo and it’s depen­den­cies Grunt an
 Another use­ful com­mand is npm list which lists all the pack­ages installed in that project or, with the -g switch, globally.
 
 Con­grat­u­la­tions, you are now all done and have Grunt, Bower and Yo prop­erly installed!
+
+
+-----------------------------------------------
+
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install build-essential openssl libssl-dev curl
+sudo apt-get install nodejs
+sudo ln -s /usr/bin/nodejs /usr/bin/node
+curl https://npmjs.org/install.sh | sudo sh
+echo prefix = ~/.node >> ~/.npmrc
+echo 'export PATH=$HOME/.node/bin:$PATH' >> ~/.bashrc
+. ~/.bashrc
+npm install -g yo
+yo
