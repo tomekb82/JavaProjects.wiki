@@ -55,13 +55,23 @@ Con­grat­u­la­tions, you are now all done and have Grunt, Bower and Yo prop�
 -----------------------------------------------
 
 sudo apt-get update
+
 sudo apt-get upgrade
+
 sudo apt-get install build-essential openssl libssl-dev curl
+
 sudo apt-get install nodejs
+
 sudo ln -s /usr/bin/nodejs /usr/bin/node
+
 curl https://npmjs.org/install.sh | sudo sh
+
 echo prefix = ~/.node >> ~/.npmrc
+
 echo 'export PATH=$HOME/.node/bin:$PATH' >> ~/.bashrc
+
 . ~/.bashrc
+
 npm install -g yo
+
 yo
