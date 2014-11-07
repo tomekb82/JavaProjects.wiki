@@ -1,3 +1,27 @@
+# Jenkins configuration
+JDK->	JDK installations:
+    Name: jdk1.7
+    JAVA_HOME: /opt/java/jdk1.7.0_67
+
+Maven-> Maven installations
+    Name: maven 3.2.2
+    MAVEN_HOME : /opt/apache-maven-3.2.2/
+
+Maven Project Configuration-> Local Maven Repository: Default (.m2 repository)
+
+Jenkins Location->Jenkins URL: http://localhost:8888/
+Jenkins Location->System Admin e-mail address: tomcio.palucj@domena.pl
+
+CVS:
+    Default Compression Level: 3			
+    Private Key Location: /home/jenkins/.ssh/id_rsa			
+    Private Key Password			
+    Known Hosts Location: /home/jenkins/.ssh/known_hosts			
+    Authentication
+
+Subversion-> Subversion Workspace Version: 1.6
+
+
 ## build project
 
 Set radiobox: Maven project
