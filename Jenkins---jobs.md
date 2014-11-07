@@ -1,3 +1,6 @@
+
+## build project
+
 ## copy package (war/ear)
 
 Source Code Management: None
@@ -39,7 +42,30 @@ nohup ssh -N -L \*:6655:10.33.11.66:5566 user@10.22.33.44 2>&1 &
 nohup ssh -N -L *:2233:10.22.44.11:1122 user@10.22.33.44 2>&1 &                                                                  
 echo "Proces wystartowany\n";                                               
 
+## close tunnel
 
+Source Code Management: None
+Build -> Execute shell: 
+Command: 
+echo "Rozlaczam istniejace tunele ssh";                                                                                             
+killall ssh || true
+echo "Stopuje VPN.\n";                                                                                                             
+## deploy script
+
+Source Code Management: None
+
+Build-> Execute shell->Command:
+    rm -f /opt/jboss6/jboss-eap-6.1/standalone/deployments/*ear.deployed 
+    sleep 10 
+    rm -f /opt/jboss6/jboss-eap-6.1/standalone/deployments/* || true 
+
+Post-build Actions-> Build other projects -> Projects to build: <JenkinsProjectName>
+Set radiobox: Trigger only if build is stable
+
+Post-build Actions->Join Trigger 
+Projects to build once, after all downstream projects have finished: copy ear/war
+
+	 
 
 
 
