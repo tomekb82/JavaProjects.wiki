@@ -1,4 +1,3 @@
-
     checkout/update:
 
     svn co http://svn.server.com/svn/project_repo
@@ -23,6 +22,7 @@
     przeglądanie różnic:
 
     svn diff
+    svn diff -r 5000:6001
 
     wyświetl zmienione pliki:
 
