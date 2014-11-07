@@ -37,6 +37,29 @@ Sign up with the username hudson (or any other name to your liking, since Jenkin
 
 
 ## Adding Your First Job
+Now that everything is up and running, it's time to create our first job. Click the New Job link:
 
+Create a freestyle project named uptime:
+
+Press Ok and on the next page, add a Execute shell build step:
+
+For the Command field, fill in uptime:
+
+Click the save button at the bottom of the screen. Once the next page is finished, loading click the Build Now button.
+
+Very shortly after click, you'll see the build show up in the build history block:
+
+Click the blue sphere for the console output:
+Schedule Your Job
+
+Jenkins can run your job on-demand or at a specific time. Now that we've set up the basic build, it's time to configure a build schedule. First, click the back to project link to return to the job overview:
+
+Once you're back on the overview, click the Configure button:
+
+This leads you to the configuration page as shown when you first set up the job. Now look for Build Triggers and check Build periodically:
+
+Now this input field accepts the Crontab syntax, so setting it to @hourly runs it every hour and * * * * * runs it every minute. If you want to do old school nightly builds like Firefox or WebKit, set it to @midnight to start it between midnight and 2:59 AM. We'll set it to 0 */6 * * *, starting it every 6 hours providing you a fresh build 4 times per day. When the job is saved, the scheduler will start the job at its designated times.
+
+There are a few special extras that come with Jenkins's scheduler. Check the blue question mark at the right of the input field to find out what exactly.
 
 
