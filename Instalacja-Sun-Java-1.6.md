@@ -1,3 +1,6 @@
+
+JDK: http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
+
 - sprawdzenie czy mamy zainstwalowane (tylko openjdk):
 
 tomek@tomek-ThinkPad-T400:/$ ls /usr/lib/jvm/
