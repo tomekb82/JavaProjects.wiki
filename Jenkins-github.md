@@ -1,0 +1,1 @@
+http://www.uvd.co.uk/blog/configuring-jenkins-continuous-integration-server-to-work-with-git/
