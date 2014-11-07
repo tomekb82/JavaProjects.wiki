@@ -1,0 +1,45 @@
+## copy package (war/ear)
+
+Source Code Management: None
+Build->Execute shell: cp /.../src/target/*.ear /opt/jboss6/jboss-eap-6.1/standalone/deployments/
+
+## create tunnel
+
+set checkbox 'This build is parameterized'
+add 2 String parameters:
+    - Name: uzytkownik
+      Default Value:
+      Description: uzytkownik
+    - Name: haslo
+      Default Value:
+      Description: haslo
+
+Source Code Management: None 
+
+Build->Execute shell:
+
+    BUILD_ID=dontKillMe
+export BUILD_ID  
+cp /opt/jenkins/vpn.txt /opt/jenkins/vpn.conf
+echo "XAuth username ${uzytkownik}">>/opt/jenkins/vpn.conf
+echo "XAuth password ${haslo}">>/opt/jenkins/vpn.conf
+echo "Rozlaczam istniejace tunele ssh"                                                                                                  
+killall ssh || true                                                                                                                     
+echo "Stopuje VPN.\n";                                                                                                                  
+sudo /sbin/vpnc-disconnect || true                                                                                                      
+cp /opt/jenkins/vpn.conf /etc/vpnc/vpn.conf                                                                                       
+echo "Startuje VPN\n";                                                                                                        
+sudo /sbin/vpnc vpn;                                                                                                                 
+sudo /sbin/route del default                                                                                                            
+sudo /sbin/route add default gw 10.0.0.1                                                                                                
+sudo /sbin/route add -net 10.232.244.22 netmask 255.255.255.0 gw 10.44.22.1                                                              
+echo "Tworze tunele ssh\n";                                                                                                             
+nohup ssh -N -L \*:1234:10.11.33.44:4444 user@10.22.33.44 2>&1 &                                                                 
+nohup ssh -N -L \*:6655:10.33.11.66:5566 user@10.22.33.44 2>&1 & 
+nohup ssh -N -L *:2233:10.22.44.11:1122 user@10.22.33.44 2>&1 &                                                                  
+echo "Proces wystartowany\n";                                               
+
+
+
+
+
