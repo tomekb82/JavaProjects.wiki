@@ -1,5 +1,23 @@
-
 ## build project
+
+Set radiobox: Maven project
+
+Set checkbox: Discard Old Builds
+Strategy: Log rotation
+Max # of builds to keep: 2
+
+Source Code Management:  Subversion 
+Repository URL: https://svn....
+Local module directory (optional): .
+Repository depth: infinity
+
+Check-out Strategy: Emulate clean checkout ...
+Repository browser: Auto
+
+Build->Root POM: pom.xml
+Build->Goals and options: clean install -Dmaven.test.skip=true
+
+Post Steps: Run only if build succeeds 
 
 ## copy package (war/ear)
 
