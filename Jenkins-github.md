@@ -49,5 +49,6 @@ Build->
 	Root POM: JavaServerFaces/pom.xml	
  	Goals and options: clean install -Dmaven.test.skip=true
 
-uwaga: projekt pobrany w '/var/lib/jenkins/workspace/projectBuild/JavaServerFaces'
 Post Steps: Run only if build succeeds	
+
+uwaga: projekt pobrany w '/var/lib/jenkins/workspace/projectBuild/JavaServerFaces'
