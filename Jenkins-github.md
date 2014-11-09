@@ -26,3 +26,28 @@ Part of the installation process will create the user `jenkins` which will envok
  
 
     Connect to the Git repo. This is a one time step which will dismiss that ‘Are you sure you want to connect’ ssh message, again jenkins won’t be able to deal with this. Just run ssh git@your_git_server_url info
+
+=================================================================================
+Moja konfiguracja:
+
+### Jenkins->Configure system
+
+Git->Git installations	
+ 	Name: Default	
+ 	Path to Git executable	: /usr/bin/git
+
+Git plugin
+ 	Global Config user.name Value		:jenkins				
+ 	Global Config user.email Value		:some@email.com
+
+### Job - build
+
+Source Code Management: Git 
+Repositories->	Repository URL: git@github.com:tomekb82/Jenkins.git
+
+Build->
+	Root POM: JavaServerFaces/pom.xml	
+ 	Goals and options: clean install -Dmaven.test.skip=true
+
+uwaga: projekt pobrany w '/var/lib/jenkins/workspace/projectBuild/JavaServerFaces'
+Post Steps: Run only if build succeeds	
