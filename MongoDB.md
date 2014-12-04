@@ -6,7 +6,11 @@
 
 4) run 'mongo'
 > show dbs
+
 > use names
+
 > db
+
 > db.mynames.insert({name: 'tomek', email: 'tt@fom.op'})
+
 > db.names.find()
