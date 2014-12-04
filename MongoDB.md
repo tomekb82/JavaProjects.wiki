@@ -13,4 +13,4 @@
 
 > db.mynames.insert({name: 'tomek', email: 'tt@fom.op'})
 
-> db.names.find()
+> db.mynames.find()
