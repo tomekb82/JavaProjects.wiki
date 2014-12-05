@@ -1,6 +1,7 @@
 http://viralpatel.net/blogs/spring-mvc-freemarker-ftl-example/
 
 maven dependencies:
+
 <dependencies>
     <dependency>
         <groupId>org.springframework</groupId>
