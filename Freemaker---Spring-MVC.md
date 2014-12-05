@@ -1,0 +1,1 @@
+http://viralpatel.net/blogs/spring-mvc-freemarker-ftl-example/
