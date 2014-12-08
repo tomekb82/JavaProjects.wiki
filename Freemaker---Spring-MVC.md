@@ -1,3 +1,5 @@
+repo project: JavaProjects/Freemaker/freemaker
+
 http://viralpatel.net/blogs/spring-mvc-freemarker-ftl-example/
 
 maven dependencies:
