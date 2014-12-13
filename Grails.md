@@ -25,7 +25,15 @@ To see your application in action, you just need to start up a server with anoth
 
 This will start an embedded server on port 8080 that hosts your application. You should now be able to access your application at the URL http://localhost:8080/helloworld/
 
+# App Example
 
+    grails
+    grails> create-domain-class org.example.Book
+    grails> create-domain-class org.example.Author
+    grails> open application.properties
+
+    grails> create-scaffold-controller org.example.Book
+    grails> create-scaffold-controller org.example.Author
 
 
 
