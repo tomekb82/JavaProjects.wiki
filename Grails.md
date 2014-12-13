@@ -34,6 +34,8 @@ This will start an embedded server on port 8080 that hosts your application. You
 
     grails> create-scaffold-controller org.example.Book
     grails> create-scaffold-controller org.example.Author
+    grails> run-app
+
 
 
 
