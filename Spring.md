@@ -89,6 +89,9 @@ CustomerRepository extends the CrudRepository interface. The type of entity and 
     Customer customer = repository.findOne(1L);
     context.close();
 
-**Restowe API: **testy przez curl (patrz repo: JPA/gs-accessing-data-rest)
+**Restowe API:** testy przez curl (patrz repo: JPA/gs-accessing-data-rest)
 
+# Web Sockets
+**repo: JavaProjects/Spring/net_official_tutorial/WebSocket/gs-messaging-stomp-websocket**
 
+hello world" application that sends messages back and forth, between a browser and the server. WebSocket is a very thin, lightweight layer above TCP. It makes it very suitable to use "subprotocols" to embed messages. STOMP messaging with Spring to create an interactive web application.
