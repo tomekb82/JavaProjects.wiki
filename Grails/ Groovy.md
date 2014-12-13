@@ -1,3 +1,9 @@
+tutorials: 
+
+http://www.vogella.com/tutorials/Grails/article.html
+
+http://www.vogella.com/tutorials/Groovy/article.html
+
 To create a Grails application you first need to familiarize yourself with the usage of the grails command which is used in the following manner:
 
     grails [command name]
