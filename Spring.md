@@ -67,3 +67,26 @@ The @ResponsePayload annotation makes Spring WS map the returned value to the re
 
 3) $ curl --header "content-type: text/xml" -d @request.xml http://localhost:8080/ws
 
+# JPA Data
+
+**repo: JavaProjects/Spring/net_official_tutorial/JPA**
+
+**Define a simple entity:** In this example, you store Customer objects, annotated as a JPA entity(@Entity).
+
+**Create simple queries: **create a repository interface that works with Customer entities, 
+
+CustomerRepository extends the CrudRepository interface. The type of entity and ID that it works with,Customer and Long, are specified in the generic parameters on CrudRepository. By extending CrudRepository, CustomerRepository inherits several methods for working with Customer persistence, including methods for saving, deleting, and finding Customer entities.
+
+    ConfigurableApplicationContext context = SpringApplication.run(Application.class);
+    CustomerRepository repository = context.getBean(CustomerRepository.class);
+    // save a couple of customers
+    repository.save(new Customer("Jack", "Bauer"));
+    // fetch all customers
+    Iterable<Customer> customers = repository.findAll();
+    // fetch an individual customer by ID
+    Customer customer = repository.findOne(1L);
+    context.close();
+
+Restowe API: testy przez curl (patrz repo: JPA/gs-accessing-data-rest)
+
+
