@@ -12,8 +12,10 @@ The findPage method is flagged with Spring’s @Async annotation, indicating it 
 # Spring boot
 **repo: JavaProjects/Spring/net_official_tutorial/spring_boot**
 
-# RESTful Web Service with jQuery
+# RESTful Web Service with jQuery/AngularJS
 **repo: JavaProjects/Spring/net_official_tutorial/gs-consuming-rest-jquery**
+
+**repo: JavaProjects/Spring/net_official_tutorial/gs-consuming-rest-angularjs**
 
 # CORS
 **repo: JavaProjects/Spring/net_official_tutorial/gs-rest-service-cors**
@@ -87,6 +89,6 @@ CustomerRepository extends the CrudRepository interface. The type of entity and 
     Customer customer = repository.findOne(1L);
     context.close();
 
-Restowe API: testy przez curl (patrz repo: JPA/gs-accessing-data-rest)
+**Restowe API: **testy przez curl (patrz repo: JPA/gs-accessing-data-rest)
 
 
