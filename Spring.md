@@ -24,3 +24,45 @@ RESTful web service with Spring that includes headers for Cross-Origin Resource 
 
 Filter requests for CORS
 So that the RESTful web service will include CORS access control headers in its response, you’ll need to write a filter that adds those headers to the response.This SimpleCORSFilter class provides a simple implementation of such a filter.SimpleCORSFilter responds to all requests with certain Access-Control-* headers. In this case, the headers are set to allow POST, GET, OPTIONS, or DELETE requests from clients originated from any host. 
+
+# SOAP web service
+**repo:JavaProjects/Spring/net_official_tutorial/SOAP_web_service**
+
+The project you create needs to include spring-ws-core as a dependency in your build file as well as wsdl4j.
+
+**Create an XML schema to define the domain:**
+The web service domain is defined in an XML schema file (XSD) that Spring-WS will export automatically as a WSDL.
+Create an XSD file with operations to return a country’s name, population, capital and currency
+
+**Generate domain classes based on an XML schema:**
+The next step is to generate Java classes from the XSD file. The right approach is do this automatically during build time using a maven plugin.
+
+**Create country repository: **
+In order to provide data to the web service, create a country repository. In this guide you create a dummy country repository implementation with hardcoded data.
+
+**Create country service endpoint:**
+To create a service endpoint, you only need a POJO with a few Spring WS annotations to handle the incoming SOAP requests.
+
+@Endpoint registers the class with Spring WS as a potential candidate for processing incoming SOAP messages.
+
+@PayloadRoot is then used by Spring WS to pick the handler method based on the message’s namespace and localPart. (@PayloadRoot(namespace = NAMESPACE_URI, localPart = "getCountryRequest"))
+
+@RequestPayload indicates that the incoming message will be mapped to the method’s request parameter.
+
+The @ResponsePayload annotation makes Spring WS map the returned value to the response payload.
+
+**Configure web service beans:** Create a new class with Spring WS related beans configuration
+
+- Spring WS uses a different servlet type for handling SOAP messages: MessageDispatcherServlet. It is important to inject and set ApplicationContext to MessageDispatcherServlet. Without that, Spring WS will not detect Spring beans automatically.
+
+- DefaultMethodEndpointAdapter configures annotation driven Spring WS programming model. This makes it possible to use the various annotations like @Endpoint mentioned earlier.
+
+- DefaultWsdl11Definition exposes a standard WSDL 1.1 using XsdSchema
+
+**Testing:**
+1)Create a file request.xml containing the following SOAP request:
+
+2)SOAP UI
+
+3) $ curl --header "content-type: text/xml" -d @request.xml http://localhost:8080/ws
+
