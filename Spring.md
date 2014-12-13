@@ -60,6 +60,7 @@ The @ResponsePayload annotation makes Spring WS map the returned value to the re
 - DefaultWsdl11Definition exposes a standard WSDL 1.1 using XsdSchema
 
 **Testing:**
+
 1)Create a file request.xml containing the following SOAP request:
 
 2)SOAP UI
