@@ -36,3 +36,6 @@
 
     svn log | sed -n '/tomasz.belina/,/-----$/ p'
 
+    wyswietl szczegoly komitu:
+ 
+    svn log --verbose -r 24537
