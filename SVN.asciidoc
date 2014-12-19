@@ -32,3 +32,7 @@
 
     svn resolve --accept=working README
 
+    sprawdz zmiany konkretnego usera:
+
+    svn log | sed -n '/tomasz.belina/,/-----$/ p'
+
