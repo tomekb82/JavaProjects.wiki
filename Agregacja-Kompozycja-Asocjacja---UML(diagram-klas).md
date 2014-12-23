@@ -1,7 +1,7 @@
 ### Zależność
 Zależność – najsłabszy związek znaczeniowy między klasami, gdy jedna z nich używa innych klas.
 
-### Agregacja
+### Agregacja - ZAWIERA, pusty romb
 
 Agregacja reprezentuje związek typu całość-część. Występuje tutaj relacja posiadania — co oznacza, że elementy częściowe mogą należeć do większej całości, jednak również mogą istnieć bez niej. Na diagramie agregację oznacza się za pomocą linii zakończonej pustym rombem.
 
@@ -10,15 +10,16 @@ Agregacja (inaczej zawieranie się, gromadzenie) w programowaniu obiektowym to s
 Agregacja jest często przedstawiana w opozycji do dziedziczenia, które polega na uszczegóławianiu typu ogólnego w celu utworzenia typu szczególnego. Agregacja nie tworzy podtypu, lecz nowy typ.
 
 Na diagramach UML agregację oznacza się pustym rombem.
-### Asocjacja
+
+### Asocjacja - linia zakończona strzałką(lub bez)
 
 Asocjacja wskazuje na trwałe powiązanie pomiędzy obiektami danych klas (np. firma zatrudnia pracowników). Na diagramie asocjację oznacza się za pomocą linii, która może być zakończona strzałką (oznaczającą kierunek nawigacji między klasami). Nazwę cechy wraz z krotnością umieszcza się w punkcie docelowym asocjacji.
 
-### Generalizacja
+### Generalizacja - niewypełniony trójkąt (strzałka)
 
 Generalizacja – związek opisujący dziedziczenie po klasach. Na diagramie generalizację oznacza się za pomocą niewypełnionego trójkąta symbolizującego strzałkę (skierowaną od klasy pochodnej do klasy bazowej).
 
-### Kompozycja
+### Kompozycja - POSIADA, wypełniony romb
 
 Kompozycja, zwana również złożeniem, jest związkiem typu całość-część. W relacji kompozycji, części należą tylko do jednej całości, a ich okres życia jest wspólny — razem z całością niszczone są również części. Na diagramie, kompozycję oznacza się za pomocą linii zakończonej wypełnionym rombem.
 
