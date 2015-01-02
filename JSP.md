@@ -77,7 +77,7 @@
         <c:set var="btnClass">
         <c:choose>
         <c:when test="${readonly}">disabled</c:when>
-        <c:when test="${finalGrades[behaviorEntry.key]!=null}">success</c:when>
+        <c:when test="${fG[bEntry.key]!=null}">success</c:when>
         <c:otherwise>danger</c:otherwise>
         </c:choose>
         </c:set>
@@ -88,7 +88,7 @@
         ...
         </c:if>
 
-        <c:if test="${notes[behaviorEntry.key] != null}">
+        <c:if test="${notes[bEntry.key] != null}">
         ...
         </c:if>
 
