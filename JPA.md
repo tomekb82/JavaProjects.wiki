@@ -11,9 +11,16 @@
 - find:
 
         Query query = this.entityManager.createQuery("from User u WHERE u.login = :login AND u.active=true",User.class);
-	query.setParameter("login", login);
-	return (User) query.getSingleResult();
+	
+        query.setParameter("login", login);
+	
+        return (User) query.getSingleResult();
 
+- findById:
+
+        public User findById(Integer id) {
+
+		return this.entityManager.find(User.class, id);
 
 - findByParam:
 
@@ -22,6 +29,17 @@
 		query.setParameter("r", r);
 		return query.getResultList();
 	}
+
+- getList:
+
+        public List<User> getList() {
+
+		return this.entityManager.createQuery("from User u",User.class).getResultList();
+
+- save:
+
+        save(User user) {
+		entityManager.persist(user);
 
 - update:
 
