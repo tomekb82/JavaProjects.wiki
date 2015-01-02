@@ -55,3 +55,74 @@
 	`<a ${(readonly) ? 'disabled="disabled"' : ''} class="btn btn-block btn-lg btn-${btnClass} "></a>	`
 
     `</td>`
+
+
+
+- choose
+
+        <c:choose>
+        <c:when test="${!consistent}">
+        ...
+        </c:when>
+        <c:when test="${readonly}">
+        ...
+        </c:when>
+        <c:otherwise>
+        ...
+        </c:otherwise>
+        </c:choose>
+
+- set/choose
+
+        <c:set var="btnClass">
+        <c:choose>
+        <c:when test="${readonly}">disabled</c:when>
+        <c:when test="${finalGrades[behaviorEntry.key]!=null}">success</c:when>
+        <c:otherwise>danger</c:otherwise>
+        </c:choose>
+        </c:set>
+
+-if
+
+        <c:if test="${!readonly}">
+        ...
+        </c:if>
+
+        <c:if test="${notes[behaviorEntry.key] != null}">
+        ...
+        </c:if>
+
+- foreach:
+
+        <c:forEach items="${b.value}" var="br" varStatus="status">
+        <tr>
+        <td>${status.count}. ${br.name}</td>
+        ...
+
+
+        <c:forEach items="${cands}" var="cand">
+        ...
+        </c:forEach>
+        <c:if test="${fn:length(cand)==0}">
+        <tr>
+        <td align="center" colspan="3">- nie zdefiniowano żadnego  -</td>
+        </tr>
+        </c:if>
+
+
+- security
+
+        <sec:authorize access="hasRole('assessor')">
+        ...						
+        </sec:authorize>
+        <sec:authorize access="!hasRole('assessor')">
+        ...
+        </sec:authorize>
+
+- link/url
+        <a href="<c:url value="/rest1/rest2/rest3/${cand.id}" />" onclick="return confirm('Czy na pewno chcesz usunąć ?')">Usuń</a>
+
+        <a href="<c:url value="/rest1/rest2/rest3/${position.id}/cands/${cand.id}" />">Podsumowanie</a>
+
+
+        <form method="post" action="<c:url value="/rest1/rest2/rest3/cand/${cand.id}" />">
