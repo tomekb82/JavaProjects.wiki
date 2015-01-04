@@ -17,4 +17,4 @@
         ui = true
 [user]
         name = Tomasz Belina
-        email = tomasz.belina@qualent.eu
+        email = tomasz.belina@gmail.com
