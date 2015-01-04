@@ -14,3 +14,7 @@ export PATH=$PATH:/home/tomek/apache-maven-3.2.2/bin
 tomekb@tomekb-Vostro-3500:~$ mcedit .bashrc
 
 tomekb@tomekb-Vostro-3500:~$ vim .bash_profile 
+
+
+
+uwaga: jezeli ustawienie nie dziala sprawdz poprawnosc wersji - czy 32 czy 64 bit
