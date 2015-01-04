@@ -1,6 +1,8 @@
 
 $ cat /home/tomek/.profile 
+
 ...
+
 export JAVA_HOME=/home/tomek/jdk1.7.0_71
 
 export MAVEN_HOME=/home/tomek/apache-maven-3.2.2
