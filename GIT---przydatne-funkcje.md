@@ -1,6 +1,10 @@
 - sprawdzenie różnic:
 `$ git status .`
 
+- zaciaganie zrodel z konkretnego brancha:
+
+    git pull origin marek
+
 - powrót do starego komita:
     git checkout e8777d8a3
 
