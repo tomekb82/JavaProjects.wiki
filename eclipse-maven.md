@@ -14,9 +14,11 @@ mvn clean install -Dmaven.test.skip=true -o -s /home/tomekb/Desktop/ASSECO/setti
 
 settings.xml:
 
-<settings>
-<usePluginRegistry>false</usePluginRegistry>
-<localRepository>/home/tomekb/Desktop/ASSECO/mvn_repo</localRepository>
+`<settings>`
+
+`<usePluginRegistry>false</usePluginRegistry>`
+
+`<localRepository>/home/tomekb/Desktop/ASSECO/mvn_repo</localRepository>`
 
 
 uwaga: jezeli projekt ma ustawione wczesniej(dla mavena) .settings, .project należy je usunać z katalogow/podkatalogow
