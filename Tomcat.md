@@ -1,3 +1,29 @@
+# conf
+
+$ sudo cat /etc/tomcat7/tomcat-users.xml
+<?xml version='1.0' encoding='utf-8'?>
+
+<tomcat-users>
+<!--
+  NOTE:  By default, no user is included in the "manager-gui" role required
+  to operate the "/manager/html" web application.  If you wish to use this app,
+  you must define such a user - the username and password are arbitrary.
+-->
+<!--
+  NOTE:  The sample user and role entries below are wrapped in a comment
+  and thus are ignored when reading this file. Do not forget to remove
+  <!.. ..> that surrounds them.
+-->
+  <role rolename="manager-gui"/>
+  <role rolename="admin-gui"/>
+  <role rolename="tomcat"/>
+  <role rolename="role1"/>
+  <user username="tomcat2" password="tomcat2" roles="manager-gui"/>
+  <user username="tomcat3" password="tomcat3" roles="admin-gui"/>
+  <user username="tomcat" password="tomcat" roles="tomcat"/>
+
+</tomcat-users>
+
 # configure Tomcat to support SSL or https
 
 1. Generate Keystore
