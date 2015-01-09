@@ -36,6 +36,8 @@ SOAP UI: narzedzie do testowania (pobrac _SoapUI-x64-5.0.0.sh_)
 
 `}`
 
+***
+
 `public class WynikiWyszukiwaniaPracownikow {`
 
     `protected List<WynikiWyszukiwaniaPracownikow> tablicaStalych;`
@@ -52,6 +54,8 @@ SOAP UI: narzedzie do testowania (pobrac _SoapUI-x64-5.0.0.sh_)
 
 `}`
 
+***
+
 `@XmlAccessorType(XmlAccessType.FIELD)`
 
 `@XmlType(name = "KryteriaWyszukiwaniaPracownikow", propOrder = {`
@@ -59,6 +63,10 @@ SOAP UI: narzedzie do testowania (pobrac _SoapUI-x64-5.0.0.sh_)
     `"nazwa"`
 
 `})`
+
+
+***
+
 `public class KryteriaWyszukiwaniaPracownikow {`
 
     `@XmlJavaTypeAdapter(Adapter8 .class)`
@@ -79,14 +87,46 @@ SOAP UI: narzedzie do testowania (pobrac _SoapUI-x64-5.0.0.sh_)
 
 `}`
 
+***
+
 `@XmlAccessorType(XmlAccessType.FIELD)`
 
 `@XmlType(name = "KontekstZwracany", propOrder = {`
 
-    `"komunikaty",`
+    `"a",`
 
-    `"pytania",`
-
-    `"zmienne"`
+    `"b"`
 
 `})`
+
+`public class KontekstZwracany {`
+
+    `protected List<A> a;`
+
+    `protected List<B> b;`
+
+    `public List<A> getA() {`
+
+        `if (a == null) {`
+
+            `a = new ArrayList<A>();`
+
+        `}`
+
+        `return this.a;`
+
+    `}`
+
+    `public List<B> getB() {`
+
+        `if (b == null) {`
+
+            `b = new ArrayList<B>();`
+
+        `}`
+
+        `return this.b;`
+
+    `}`
+
+`}`
