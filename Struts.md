@@ -1,3 +1,5 @@
+https://www.youtube.com/watch?v=uq0atEjXmqQ
+
 http://www.mkyong.com/struts/struts-spring-hibernate-integration-example/
 
 http://www.mkyong.com/struts2/struts-2-spring-hibernate-integration-example/
