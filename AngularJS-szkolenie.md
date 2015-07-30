@@ -34,3 +34,7 @@ Aplikacje napisane w TypeScript kompilują się bezpośrednio do języka JavaScr
 - struktura:
 + head: bootstrap.css
 + body: 1)jquery.js 2) angular.js 3) boostrap.js 4) puginy + dodatki js - kolejność ma znaczenie (!)
+- animacje: **animate.css** - lepszy niż jquery dla większych aplikacji
+- czas ładowania bootstrapa: ok.150ms
+- bootstrap - oparty na klasach np. class="row animated fadeInLeft"
+- klucz do sukcesu: NIE ODŚWIEŻAJ
