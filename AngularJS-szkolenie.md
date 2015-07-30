@@ -25,8 +25,8 @@ Aplikacje napisane w TypeScript kompilują się bezpośrednio do języka JavaScr
         + **multi-routing**: kilka dyrektyw [ui-view] ), obiekt state(url, obiekty views)
 - **GoogleCrawler** - wspomaga indeksowanie strony (Google Boot indeksuje)
 - **html5Mode=true** jeżeli chcemy usunąć ze ścieżki **'#'**
-- trzymanie **historii **przeglądania stron - trzeba zrealizować serwis zapamietujący stany -> wtedy można zrealizować cofanie (warunek, że każda podstrona musi mieć zdefiniowany szablon)
-- **animacje **- płynne przełączanie. z wykorzystaniem [**ng-enter, ng-leave**]
+- trzymanie **historii** przeglądania stron - trzeba zrealizować serwis zapamietujący stany -> wtedy można zrealizować cofanie (warunek, że każda podstrona musi mieć zdefiniowany szablon)
+- **animacje** - płynne przełączanie. z wykorzystaniem [**ng-enter, ng-leave**]
 - prerender - generuje htmla
 - ksiażka: _"AngularJS - pierwsze kroki"_
 
@@ -38,3 +38,16 @@ Aplikacje napisane w TypeScript kompilują się bezpośrednio do języka JavaScr
 - czas ładowania bootstrapa: ok.150ms
 - bootstrap - oparty na klasach np. class="row animated fadeInLeft"
 - klucz do sukcesu: NIE ODŚWIEŻAJ
+
+## III. AngularJS + The Reactive Manifesto v.2.0
+- firma: **EvoJam**
+- **TypeScript **- kontrola typów, pozwala wychwycić błędy
+- **ReactiveManifesto **- aplikacja powinna być reaktywna, spełniać wszystkie poniższe 4 cechy jednocześnie
++ Responsive - szybka odpowiedź (w 100ms)
++ Resilient
++ Elastic - skalowanie, replikacja
++ Message Driven - komunikowanie systemów przez wiadomości
+- dodawaj obsługę błędów na frontendzie
+- nie wszystkie dane są potrzebne i muszą się załadować
+- separacja dyrektyw, podzielenie projektu na kilka wydzielonych części
+- strona: **http://triangular.io**
