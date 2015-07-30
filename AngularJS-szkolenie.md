@@ -18,3 +18,11 @@ Aplikacje napisane w TypeScript kompilują się bezpośrednio do języka JavaScr
 	+ zrywamy więź między widokami i ścieżkami, może być 1 url i kilka różnych podstron
 	+ na 1 stronie można zdefiniować kilka routingów
 	+ wymagane komponenty: **[ui.router]**, wstrzykiwany przez DI (dependency injection)
+        + serwis **$stateProvider**: zawiera metodę **state** (nazwa, obiekt:{url,szablon,kontroler})
+        + przełączanie między stanami z użyciem dyrektywy **[ui-sref]**
+        + znacznik **[ui-view]** do wyświetlenia widoku
+        + zagnieżdzony routing(podstrony): stosuj max.3 zagdnieżdzenia(user-friendly), dziedziczenie (np.home.nowaPodstrona, home.nowaPostrona.nowaPodPodstrona)
+        + **multi-routing**: kilka dyrektyw [ui-view] ), obiekt state(url, obiekty views)
+- **GoogleCrawler **- wspomaga indeksowanie strony (Google Boot indeksuje)
+- **html5Mode=true** jeżeli chcemy usunąć ze ścieżki **'#'**
+- trzymanie **historii **przeglądania stron - trzeba zrealizować serwis
