@@ -41,8 +41,8 @@ Aplikacje napisane w TypeScript kompilują się bezpośrednio do języka JavaScr
 
 ## III. AngularJS + The Reactive Manifesto v.2.0
 - firma: **EvoJam**
-- **TypeScript **- kontrola typów, pozwala wychwycić błędy
-- **ReactiveManifesto **- aplikacja powinna być reaktywna, spełniać wszystkie poniższe 4 cechy jednocześnie
+- **TypeScript** - kontrola typów, pozwala wychwycić błędy
+- **ReactiveManifesto** - aplikacja powinna być reaktywna, spełniać wszystkie poniższe 4 cechy jednocześnie
 + Responsive - szybka odpowiedź (w 100ms)
 + Resilient
 + Elastic - skalowanie, replikacja
