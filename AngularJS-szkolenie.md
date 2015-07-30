@@ -23,6 +23,14 @@ Aplikacje napisane w TypeScript kompilują się bezpośrednio do języka JavaScr
         + znacznik **[ui-view]** do wyświetlenia widoku
         + zagnieżdzony routing(podstrony): stosuj max.3 zagdnieżdzenia(user-friendly), dziedziczenie (np.home.nowaPodstrona, home.nowaPostrona.nowaPodPodstrona)
         + **multi-routing**: kilka dyrektyw [ui-view] ), obiekt state(url, obiekty views)
-- **GoogleCrawler **- wspomaga indeksowanie strony (Google Boot indeksuje)
+- **GoogleCrawler** - wspomaga indeksowanie strony (Google Boot indeksuje)
 - **html5Mode=true** jeżeli chcemy usunąć ze ścieżki **'#'**
-- trzymanie **historii **przeglądania stron - trzeba zrealizować serwis
+- trzymanie **historii **przeglądania stron - trzeba zrealizować serwis zapamietujący stany -> wtedy można zrealizować cofanie (warunek, że każda podstrona musi mieć zdefiniowany szablon)
+- **animacje **- płynne przełączanie. z wykorzystaniem [**ng-enter, ng-leave**]
+- prerender - generuje htmla
+- ksiażka: _"AngularJS - pierwsze kroki"_
+
+## II. AngularJS + Boostrap
+- struktura:
++ head: bootstrap.css
++ body: 1)jquery.js 2) angular.js 3) boostrap.js 4) puginy + dodatki js - kolejność ma znaczenie (!)
