@@ -10,7 +10,7 @@ Aplikacje napisane w TypeScript kompilują się bezpośrednio do języka JavaScr
 ## I. UI-Router 
 - **Single Page Application[SPA]** (aplikacja webowa na 1 stronie, wszystko pobierane podczas jednego ładowania)
 - **Routing** - służy do przeładowywania szablonów, ułatwia modularyzację
-- **ngRoute **- standardowy routing, wiąże szablon z kontrolerem, wykorzystuje:
+- **ngRoute** - standardowy routing, wiąże szablon z kontrolerem, wykorzystuje:
 	+ serwis **$routeProvider**
 	+ dyrektywę **ngView** (wykorzystuje serwis $route)
 - **UI-Router** - zewnętrzna biblioteka AngularJS
