@@ -1,3 +1,6 @@
+
+PROTACTOR  ->  SELENIUM  -> kod java script
+
 - framework **jasmine**
 
 - instalujemy **protactor** (pośrednik między przegladarką i selenium) - rozszerzenie do selenium drivera
