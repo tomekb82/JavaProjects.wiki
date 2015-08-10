@@ -30,4 +30,4 @@ webdriver-manager start
 
 - **Elementor** - narzędzie do debugowania testów
 
-- plugin Elementor w chrome
+- plugin Elementor do przeglądarki w chrome - pozwala wyciągać selectory/lokatory (generuje lokatory do protaktora)
