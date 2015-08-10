@@ -1,6 +1,6 @@
 - framework **jasmine**
 
-- instalujemy **protactor** (pośrednik między przegladarką i selenium)
+- instalujemy **protactor** (pośrednik między przegladarką i selenium) - rozszerzenie do selenium drivera
 
 npm install -g protractor
 
