@@ -29,3 +29,5 @@ webdriver-manager start
 
 
 - **Elementor** - narzędzie do debugowania testów
+
+- plugin Elementor w chrome
