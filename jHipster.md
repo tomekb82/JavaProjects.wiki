@@ -1,5 +1,9 @@
 https://jhipster.github.io/
 
+0. 
+
+$ sudo chown -R tomek /usr/local/
+
 1. Install Yeoman
 
         sudo apt-get install nodejs-legacy  (optional)
