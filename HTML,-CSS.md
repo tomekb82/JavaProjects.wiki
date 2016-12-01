@@ -1,6 +1,8 @@
 
 - dokumentacja: strona MDN (lepsza) lub W3C
 
-- weryfikacja HTML + CSS
+- www: http://caniuse.com/
 
+
+- weryfikacja HTML + CSS
 http://jsfiddle.net/
