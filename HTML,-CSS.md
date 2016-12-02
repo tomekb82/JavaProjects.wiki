@@ -12,7 +12,7 @@
 
 * korzystaj ze strony 'http://caniuse.com/' w celu sprawdzenia zgdoności
 
-* uważaj na marginesy - nakładają się
+* uważaj na marginesy - nakładają się (wyjątkiem są float-y gdzie nie nakładaja się i sumuja sie)
 
 * używaj 'box-sizing' - ustawia wys/szer taką jak chcemy (z width/height + padding + border, bez marginesów)
 
