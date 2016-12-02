@@ -35,6 +35,9 @@
 - fonty: @font-face
 
 - fonty www: https://www.fontsquirrel.com/
+
+- fonty pobierane z google: https://fonts.google.com/
+
 - nie stosujemy text-align (ew."left")
 - weryfikacja HTML + CSS
 http://jsfiddle.net/
