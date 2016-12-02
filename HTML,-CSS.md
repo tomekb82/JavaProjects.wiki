@@ -1,6 +1,7 @@
 
 # Good practises and useful informations
 
+* używaj dobrego edytora tekstu: brackets/ sublimeText podwiadającego składnię
 * używaj pliku reset.css
 
 * style w plikach css, używaj @import dla bazowych css
