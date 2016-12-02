@@ -40,7 +40,7 @@
 
 - nie stosujemy text-align (ew."left")
 
-- tło: background-image/background-position/background-size
+- tło: background-image /background-position=center center /background-size=cover/contain
 
 - weryfikacja HTML + CSS
 http://jsfiddle.net/
