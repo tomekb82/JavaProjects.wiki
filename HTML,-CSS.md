@@ -26,7 +26,9 @@
 
 * kolory CSS: https://color.adobe.com/pl/create/color-wheel/
 
+* przydatne css:
 
+** line-height
 
 - weryfikacja HTML + CSS
 http://jsfiddle.net/
