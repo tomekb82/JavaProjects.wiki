@@ -32,5 +32,9 @@
 
 ** line-height
 
+- fonty: @font-face
+
+- fonty www: https://www.fontsquirrel.com/
+- nie stosujemy text-align (ew."left")
 - weryfikacja HTML + CSS
 http://jsfiddle.net/
