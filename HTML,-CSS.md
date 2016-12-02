@@ -24,6 +24,7 @@
 
 * dokumentacja: strona MDN (lepsza) lub W3C
 
+* kolory CSS: https://color.adobe.com/pl/create/color-wheel/
 
 
 
