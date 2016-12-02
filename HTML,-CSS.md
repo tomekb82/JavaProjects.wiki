@@ -26,6 +26,8 @@
 
 * kolory CSS: https://color.adobe.com/pl/create/color-wheel/
 
+* stylowanie: https://www.gridlover.net/try
+
 * przydatne css:
 
 ** line-height
