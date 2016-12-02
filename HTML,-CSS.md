@@ -1,9 +1,29 @@
 
-- dokumentacja: strona MDN (lepsza) lub W3C
+# Good practises and useful informations
 
-- www: http://caniuse.com/
+* używaj pliku reset.css
 
-- reset.css
+* style w plikach css, używaj @import dla bazowych css
+
+* w bazowych css używaj jednostek px/dp, 
+
+* w podrzędnych css używaj względnych jednostek: %, @rem
+
+* korzystaj ze strony 'http://caniuse.com/' w celu sprawdzenia zgdoności
+
+* uważaj na marginesy - nakładają się
+
+* używaj 'box-sizing' - ustawia wys/szer taką jak chcemt (z width/height + padding + border, bez marginesów)
+
+* używaj prostych nazw selektorów
+
+* nie używaj identyfikatorów w css
+
+* pamiętaj jak obliczać wartości css (id=10^2, klasa=10^1, tag=10^0), elementy sumują się w ramach tym samych kategorii
+
+* dokumentacja: strona MDN (lepsza) lub W3C
+
+
 
 
 - weryfikacja HTML + CSS
