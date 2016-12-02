@@ -36,7 +36,7 @@
 
 - fonty www: https://www.fontsquirrel.com/
 
-- fonty pobierane z google: https://fonts.google.com/
+- fonty pobierane z google: https://fonts.google.com/   + zaznacz Latin Extended w sekcji Language(polskie znaki)
 
 - nie stosujemy text-align (ew."left")
 - weryfikacja HTML + CSS
