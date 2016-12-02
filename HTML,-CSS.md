@@ -39,5 +39,8 @@
 - fonty pobierane z google: https://fonts.google.com/   + zaznacz Latin Extended w sekcji Language(polskie znaki)
 
 - nie stosujemy text-align (ew."left")
+
+- tło: background-image/background-position/background-size
+
 - weryfikacja HTML + CSS
 http://jsfiddle.net/
