@@ -34,7 +34,7 @@
 
 - fonty: @font-face
 
-- fonty www: https://www.fontsquirrel.com/
+- fonty www: https://www.fontsquirrel.com/, www.dafont.com, https://typekit.com/fonts (płatne, ale super)
 
 - fonty pobierane z google: https://fonts.google.com/   + zaznacz Latin Extended w sekcji Language(polskie znaki)
 
