@@ -13,7 +13,7 @@
 
 * uważaj na marginesy - nakładają się
 
-* używaj 'box-sizing' - ustawia wys/szer taką jak chcemt (z width/height + padding + border, bez marginesów)
+* używaj 'box-sizing' - ustawia wys/szer taką jak chcemy (z width/height + padding + border, bez marginesów)
 
 * używaj prostych nazw selektorów
 
