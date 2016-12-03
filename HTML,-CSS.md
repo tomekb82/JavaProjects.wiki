@@ -42,6 +42,8 @@
 
 - tło: background-image /background-repeat=no-repeat/ background-position=center center /background-size=cover/contain
 
+- grafika: używaj SVG
+
 - grafika www:https://www.pexels.com
 
 - ikony www: http://iconmonstr.com/  , www.iconfinder.com,  http://tympanus.net
