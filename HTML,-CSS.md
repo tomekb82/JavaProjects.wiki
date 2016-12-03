@@ -42,5 +42,8 @@
 
 - tło: background-image /background-repeat=no-repeat/ background-position=center center /background-size=cover/contain
 
+- grafika www:https://www.pexels.com
+
+
 - weryfikacja HTML + CSS
 http://jsfiddle.net/
