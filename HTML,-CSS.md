@@ -44,6 +44,7 @@
 
 - grafika www:https://www.pexels.com
 
+- ikony www: http://iconmonstr.com/
 
 - weryfikacja HTML + CSS
 http://jsfiddle.net/
