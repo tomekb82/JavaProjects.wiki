@@ -30,11 +30,11 @@ css: html: **font-size=62.5%; font-family**
 - usunięcie podklreślenie w linkach: **text-decoration: none**
 
 - osadzanie tła: warto dodac w znaczniku 'html' w css 
-{code}
+`
 background: #ff0 url(a.jpg) fixed no-repeat; 
 background-size: contain;
 //height: 100vh; (opcjonalne)
-{code}
+`
 
 - "hamburger": 
 {code}
