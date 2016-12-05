@@ -45,9 +45,21 @@
 - pozycjonowanie i marginesy:
 
 - przyciąganie artykułu do prawej
-`height: 100%`
+
+`width: 50%`
+`min-width: 600px;`
+`max-width: 850px;`
 `position:ablsolute`
 `right: 5%;`
+
+- ujemnt marginesy - "nachodzenie naglowka"
+
+- kontekst pozycjonujacy position:realtive
+element pozycjonowany: position:absolute,
+
+mozna wtedy na el.pozycjonowanym ustawiac: right:0/bottom=5%
+
+- przyklejanie: display: inline-block - wymuszanie liniowosci na elementcie blokowym
 
 
 
