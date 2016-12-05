@@ -98,10 +98,34 @@ oraz @import w pliku css
 `html:after - dodaj cos w html zaelementem`
 
 
-- RWD:
+- RWD: strona powinna wyglądac dobrze na kazdej rozdzielczości
 
+przez @media queries
 
+`@media all and (max width: 1280px){`  
+   `html{`
+     `background: #ff0; // wyłączamy tło`
+   `}`
+   `section{`
+     `width: 75%`
+   `}`
+   `.bg{`
+     `background: ulr(obrazek.jpg) fixed no-repeat;`
+     `height: 300px;`
+   `}`
+`}`
+`@media all and (max width: 768px){` 
+   `hgroup{`
+    `margin-left:0;`
+   `}`
+  `figure{`
+   `dislay:none;`
+  `}`
+  `section{`
+    
+  `}`
 
+`}`
 
 
 ****
