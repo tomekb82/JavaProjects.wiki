@@ -62,6 +62,37 @@ mozna wtedy na el.pozycjonowanym ustawiac: right:0/bottom=5%
 - przyklejanie: display: inline-block - wymuszanie liniowosci na elementcie blokowym
 
 
+- stylowanie figure - wciąganie obrazka przez flaot
+
+`float: left; `
+
+
+- dodawanie/podział akapitów w tekście: dodajemy klasy
+
+`column-count: 2; `
+`margin`
+`padding `
+
+- nieruchomy hamgurgera
+
+`position:fixed; // staje obiektem inline, trzeba dodac width`
+`right: 0`
+`z-index:9999;`
+
+- footer:
+
+`position:fixed`
+`bottpm:0`
+`right:0;`
+`padding:1rem;`
+`background: #fff;`
+
+
+- dodanie ramki
+
+
+
+
 
 ****
 # Good practises and useful informations
