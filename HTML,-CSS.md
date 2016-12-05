@@ -42,6 +42,14 @@
 `height=3.2rem;`
 `display:block;`
 
+- pozycjonowanie i marginesy:
+
+- przyciąganie artykułu do prawej
+`height: 100%`
+`position:ablsolute`
+`right: 5%;`
+
+
 
 ****
 # Good practises and useful informations
