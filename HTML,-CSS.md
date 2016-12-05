@@ -157,6 +157,32 @@ przez @media queries
 `}`
 
 
+
+- menu:
+
+`float: right;`
+
+`float: left;`
+
+`text-align: right`
+
+// dodanie strzalki
+
+`list-style-image: ulr(strzelka.jpg);`
+
+lub
+`backgorund: url(strzalka.jpg) right no-repeat;`
+
+`padding-right: 4rem;`
+
+`line-height: 1reml`
+
+`margin: 3 rem;`
+
+
+- dodanie formularza w menu
+
+
 ****
 # Good practises and useful informations
 
