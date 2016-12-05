@@ -88,7 +88,7 @@ mozna wtedy na el.pozycjonowanym ustawiac: right:0/bottom=5%
 `background: #fff;`
 
 
-- dodanie ramki
+- dodanie ramki: www.csswizardry.com
 
 
 
