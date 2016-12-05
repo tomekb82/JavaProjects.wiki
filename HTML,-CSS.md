@@ -7,9 +7,9 @@
 - dodaj **grid**(grdlovers.net) i **fonty**(google fonts)
 
 - css: używaj rem
-{code}
-css: html: **font-size=62.5%; font-family**
-{code}
+
+` html: font-size=62.5%; font-family`
+
 
 - css: dodaj kolory
 
@@ -30,18 +30,18 @@ css: html: **font-size=62.5%; font-family**
 - usunięcie podklreślenie w linkach: **text-decoration: none**
 
 - osadzanie tła: warto dodac w znaczniku 'html' w css 
-`
-background: #ff0 url(a.jpg) fixed no-repeat; 
-background-size: contain;
-//height: 100vh; (opcjonalne)
-`
+
+`background: #ff0 url(a.jpg) fixed no-repeat; `
+`background-size: contain;`
+`//height: 100vh; (opcjonalne)`
+
 
 - "hamburger": 
-{code}
-background: ulr(a.jpg) right no-repeat;
-height=3.2rem;
-display:block;
-{code}
+
+`background: ulr(a.jpg) right no-repeat;`
+`height=3.2rem;`
+`display:block;`
+
 
 ****
 # Good practises and useful informations
