@@ -19,10 +19,31 @@ css: html: **font-size=62.5%; font-family**
 
 - ostyluj elementy przez **display:inline, inline-block**(el.liniowy zachowuje sie jak blokowy przy zmianie rozmiaru okna)
 
+- stylowanie tekstu: font-size, line-height, font-weight, 
 
+- "kropka" : **border-radius: 1 rem**
 
+- zaokrąglanie menu: *border-top-left-radius: 2 rem*
 
+- przekeślenie tekstu: **text-decoration: line-through**
 
+- usunięcie podklreślenie w linkach: **text-decoration: none**
+
+- osadzanie tła: warto dodac w znaczniku 'html' w css 
+{code}
+background: #ff0 url(a.jpg) fixed no-repeat; 
+background-size: contain;
+//height: 100vh; (opcjonalne)
+{code}
+
+- "hamburger": 
+{code}
+background: ulr(a.jpg) right no-repeat;
+height=3.2rem;
+display:block;
+{code}
+
+****
 # Good practises and useful informations
 
 * używaj dobrego edytora tekstu: brackets/ sublimeText podwiadającego składnię
