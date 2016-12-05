@@ -230,6 +230,17 @@ margin-right: -3reml
 
 }
 
+
+- wyświetlanie/ukrywanie menu - dodajmey osobny div
+
+.hoverme:hover header {
+
+  display:block;
+
+}
+
+
+
 ****
 # Good practises and useful informations
 
