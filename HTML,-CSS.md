@@ -182,6 +182,53 @@ lub
 
 - dodanie formularza w menu
 
+`<form action="/mail" method="post"`
+
+`</form>`
+
+- stylowanie formularza
+
+input, textarea {
+
+  width:35rem
+
+background: none
+
+border:2px #d1d1d3 solid
+
+margin:: .5rem
+
+padding: 1 rem
+
+color: #fff
+
+font-size: 1.7rem;
+}
+
+
+- style buttona: dodanie kursora przez *cursor*
+
+button{
+
+backgrund: #d1d1d3
+
+border: none;
+
+passding: 2 rem 6 rem
+
+font-size: 1.5rem;
+
+font-weight:bold;
+
+float:right;
+
+cursor: pointer;
+
+margin-top: -1.5rem;
+
+margin-right: -3reml
+
+}
 
 ****
 # Good practises and useful informations
