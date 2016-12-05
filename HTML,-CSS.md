@@ -2,7 +2,17 @@
 
 - opisanie struktury dokumentu (section, header, div, p, a, hgroup, nav, figure)
 
-- 
+- dodaj reset.css (@import)
+
+- dodaj grid (grdlovers.net) i fonty (google fonts)
+
+- css: używaj rem
+{code}
+css: html: fint-size=62.5%; font-family
+{code}
+
+- css: dodaj kolory
+
 
 
 # Good practises and useful informations
