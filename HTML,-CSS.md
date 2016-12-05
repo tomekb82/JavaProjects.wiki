@@ -1,6 +1,6 @@
 # Plan działań:
 
-- opisanie struktury dokumentu (sekcje, divy, akapity, linki)
+- opisanie struktury dokumentu (section, header, div, p, a, hgroup, nav, figure)
 
 - 
 
