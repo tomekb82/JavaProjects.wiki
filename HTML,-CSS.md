@@ -88,7 +88,17 @@ mozna wtedy na el.pozycjonowanym ustawiac: right:0/bottom=5%
 `background: #fff;`
 
 
-- dodanie ramki: www.csswizardry.com
+- dodanie ramki: http://csswizardry.com/2010/12/simplified-page-borders-in-pure-css/
+
+oraz @import w pliku css
+
+- pseduokolasy: 
+
+`html:before  - dodaj cos w html przed elementem, `
+`html:after - dodaj cos w html zaelementem`
+
+
+- RWD:
 
 
 
