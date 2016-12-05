@@ -1,3 +1,9 @@
+# Plan działań:
+
+- opisanie struktury dokumentu (sekcje, divy, akapity, linki)
+
+- 
+
 
 # Good practises and useful informations
 
