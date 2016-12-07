@@ -19,5 +19,7 @@
 
 ### obiekty
 
- - odwołania: person.lastname lub person[lastname]
+- odwołania: person.lastname lub person[lastname]
+
+- usuwanie właściwości obiektów:  `delete person.age;`
 
