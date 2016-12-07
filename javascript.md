@@ -55,5 +55,13 @@ arr.**splice(1,1)**, arr.splice(-2, 2), arr.splice(-2,2,"t1", "t2") - usuń od-d
 
 - sortowanie
 
+arr.**sort()** - sortowanie alfabetycznie
+
+arr.sort(function(a, b){ return a-b }); - sortowanie numeryczne
+
+do funkcji sort przekazujemy metody, która może porównywać właściwości obiektów
+
+
+
 - metody: 
 
