@@ -33,3 +33,27 @@
 
 ### tablice
 
+- arr.length
+
+- var arr= [{name:"test"} ,2, 2];
+
+- dodawanie: arr.**push**("dodaj na końcu tablicy"); arr.**unshift**("dodaj na początku tablicy");
+
+- usuwanie: 
+
+arr.length = 2; - przycięcie tablicy
+ 
+arr.length =0; - wyczyszczenie całej tablicy
+
+**delete** numbers[2] - ustawienie 'undefined' pod indeksem w tablicy
+
+arr.**pop()**  - usuń ostatni element i zwraca ostatni element
+
+arr.**shift()** - usuń pierwszy element z tablicy i zwraca pierwszy element listy
+
+arr.**splice(1,1)**, arr.splice(-2, 2), arr.splice(-2,2,"t1", "t2") - usuń od-do oraz inne
+
+- sortowanie
+
+- metody: 
+
