@@ -19,7 +19,11 @@
 
 ### obiekty
 
-- odwołania: person.lastname lub person[lastname]
+- odwołania: `person.lastname` lub `person[lastname]`
+
+- przypisanie `person.lastname = "ee";`
 
 - usuwanie właściwości obiektów:  `delete person.age;`
+
+- przekazywanie obiektów przez referencje: `var person2 = person; person2.age = changed_value;`
 
