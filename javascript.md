@@ -1,3 +1,5 @@
-- zawsze dodawaj var przed nazwa zmiennej (inaczej globalna)
+- zawsze dodawaj *var* przed nazwa zmiennej (inaczej globalna)
 
-- typeof imie
+- porównywanie wartości oraz *typu*: '==="
+
+- *typeof* imie
