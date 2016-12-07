@@ -1,8 +1,13 @@
+
+### podstawy
+
 - zawsze dodawaj **var** przed nazwa zmiennej (inaczej globalna)
 
 - porównywanie wartości oraz **typu**: '==="
 
 - **typeof** imie
+
+### pętle
 
 - for-in
 
@@ -11,3 +16,8 @@
 `  console.log(key + ": " + person[key]);`
 
 `}`
+
+### obiekty
+
+ - odwołania: person.lastname lub person[lastname]
+
