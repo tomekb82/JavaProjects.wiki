@@ -3,3 +3,7 @@
 - porównywanie wartości oraz **typu**: '==="
 
 - **typeof** imie
+
+- for-in
+
+`for(var key in person){}`
