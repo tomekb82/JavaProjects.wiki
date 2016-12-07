@@ -6,4 +6,8 @@
 
 - for-in
 
-`for(var key in person){}`
+`for(var key in person){`
+
+`  console.log(key + ": " + person[key]);`
+
+`}`
