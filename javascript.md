@@ -85,5 +85,11 @@ do funkcji sort przekazujemy metody, która może porównywać właściwości ob
 
 - **hoisting** - wynoszenie na górę zakresu gdzie zostałą zadeklarowana (dotyczy funkcji a nie zmiennych)
 
+- funkcja hoistingowa: function sayHello(){}
+
+- funkcje NIE-hoistingowa: var sayHello = function(){}
+
+
+
 
 
