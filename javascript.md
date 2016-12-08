@@ -81,3 +81,9 @@ do funkcji sort przekazujemy metody, która może porównywać właściwości ob
 
 **map**: arr.map(function(value){return value*-1;});
 
+### funkcje
+
+- **hoisting** - wynoszenie na górę zakresu gdzie zostałą zadeklarowana (dotyczy funkcji a nie zmiennych)
+
+
+
