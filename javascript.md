@@ -89,6 +89,16 @@ do funkcji sort przekazujemy metody, która może porównywać właściwości ob
 
 - funkcje NIE-hoistingowa: var sayHello = function(){}
 
+- obiekty są przekazywane przez referencje
+
+function sayHello(obj){
+
+obj ={} // nie zmieni obiektu, nadpisywana tylko lokalna zmienna
+
+obj.firstName = "inne imie" // funkcja zmieni właściwosc obiektu, odwołanie przez referencje (!)
+
+}
+
 
 
 
