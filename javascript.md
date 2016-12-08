@@ -65,6 +65,19 @@ arr.sort(function(a, b){ return a-b }); - sortowanie numeryczne
 do funkcji sort przekazujemy metody, która może porównywać właściwości obiektów
 
 
+- przydatne metody: 
 
-- metody: 
+**slice**: var half = arr.slice(0, 3);  - przytnij tabele
+
+**join**: arr.join(", ") - łączy wszystkie elementy tablicy poprzez podany ciąg
+
+**indexOf**: arr.indexOf(3) !==-1 - zwraca elementu o wartosci "3", sprawdzamy czy element istnieje
+
+**concat**: arr.concat(half) - łączenie tablic, nie modyfikujemy oryginalnej tablicy
+
+**forEach**: arr.forEach(function(value,index,array){ console.log(value)});
+
+**filter**: arr.filter(function(value){ return value > 10});
+
+**map**: arr.map(function(value){return value*-1;});
 
