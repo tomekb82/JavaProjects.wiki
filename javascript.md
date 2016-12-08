@@ -1,3 +1,6 @@
+### dokumentacja
+
+https://developer.mozilla.org/pl/docs/Web/JavaScript/Referencje/Obiekty/Array
 
 ### podstawy
 
