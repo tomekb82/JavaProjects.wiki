@@ -121,7 +121,7 @@ parseFloat(), parseInt()
 
 var n1 = new String("tekst") - zwrócony obiekt
 
-var n2 = String(23) - zwrócona wartość prymitywna
+var n2 = String(23) - zwrócona wartość prymitywna (podobnie jak n2 = "")
 
 n.length, 
 
@@ -150,6 +150,28 @@ Number.MAX_VALUE, Number.MIN_VALUE,
 n.toString(16) - podajemy podstawę do jakiego konwertujemy liczbę
 
 n.toFixed(2) - dwa miejsca po przecinku
+
+### Boolean
+
+var b = new Boolean([1,2]);
+
+b.valueOf() - pobiera wartość prymitywną z obiektu
+
+### Array
+
+var arr = []; - obiekt, zalecany
+
+var arr = new Array(); - obiekt, nie jest zalecany
+
+new Array(10) - tworzy pustą tablicę o 10 elementach
+
+new Array(1,2) - tworzona jest normalna tablice [1,2]
+
+### Function
+
+
+
+
 
 
 
