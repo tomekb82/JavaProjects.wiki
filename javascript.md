@@ -109,6 +109,12 @@ function(){} - mozemy przekazywac jako parametry
 
 (function(){})()  - samowywołujaca się funkcja anonimowa, nazwy zmiennych widoczne tylko w zasiegu tej funkcji anonimowej
 
+- globalne funkcje:
+
+isNaN()
+
+parseFloat(), parseInt()
+
 
 
 
