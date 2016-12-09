@@ -115,6 +115,10 @@ isNaN()
 
 parseFloat(), parseInt()
 
+### wbudowane obiekty javascript
+
+
+
 
 
 
