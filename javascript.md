@@ -130,7 +130,7 @@ n.indexOf("r"),
 n.replace("z", "na"), 
 n.slice(0,1),
 n.substr(0,1), 
-n.split(", 2),
+n.split(" "),
 n.toLowerCase()
 
 
