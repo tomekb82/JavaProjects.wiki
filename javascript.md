@@ -241,6 +241,13 @@ try {
 }
 
 
+throw {
+
+  message: "brak danych" 
+}
+
+throw new Error("brak danych");
+
 
 
 
