@@ -103,5 +103,17 @@ obj.firstName = "inne imie" // funkcja zmieni właściwosc obiektu, odwołanie p
 
 - function(a,b){ console.log(arguments);}
 
+- funkcja **anonimowa**: 
+
+function(){} - mozemy przekazywac jako parametry
+
+(function(){})()  - samowywołujaca się funkcja anonimowa, nazwy zmiennych widoczne tylko w zasiegu tej funkcji anonimowej
+
+
+
+
+
+
+
 
 
