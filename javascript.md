@@ -117,6 +117,29 @@ parseFloat(), parseInt()
 
 ### wbudowane obiekty javascript
 
+#### String
+
+var n1 = new String("tekst") - zwrócony obiekt
+
+var n2 = String() - zwrócona wartość prymitywna
+
+n.length, 
+n[1], 
+n.charAt(1), 
+n.indexOf("r"), 
+n.replace("z", "na"), 
+n.slice(0,1),
+n.substr(0,1), 
+n.split(", 2),
+n.toLowerCase()
+
+
+
+
+
+
+
+
 
 
 
