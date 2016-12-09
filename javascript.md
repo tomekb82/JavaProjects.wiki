@@ -101,7 +101,7 @@ obj.firstName = "inne imie" // funkcja zmieni właściwosc obiektu, odwołanie p
 
 - funkcje tworzą nowy zakres zmiennych
 
-
+- function(a,b){ console.log(arguments);}
 
 
 
