@@ -121,7 +121,7 @@ parseFloat(), parseInt()
 
 var n1 = new String("tekst") - zwrócony obiekt
 
-var n2 = String() - zwrócona wartość prymitywna
+var n2 = String(23) - zwrócona wartość prymitywna
 
 n.length, 
 
@@ -143,7 +143,13 @@ n.toLowerCase()
 
 ### Number
 
+Number("23)
 
+Number.MAX_VALUE, Number.MIN_VALUE, 
+
+n.toString(16) - podajemy podstawę do jakiego konwertujemy liczbę
+
+n.toFixed(2) - dwa miejsca po przecinku
 
 
 
