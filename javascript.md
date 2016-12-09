@@ -169,6 +169,64 @@ new Array(1,2) - tworzona jest normalna tablice [1,2]
 
 ### Function
 
+new Function ("par1", "par2", "return par1 + ' ' par2");
+
+- funkcja jest obiektem
+
+ f.length
+
+### Math
+
+- biblioteka matematyczna
+
+- metody: abs(), round(), ceil(), floor(), max(), min(), random()
+
+### Date
+
+- pobieranie aktualnej daty
+
+var d = new Date();
+
+new Date(322232323323) - liczba ms od 1970
+
+new Date(2015, 0) - 1 stycznia 2015
+
+var d = Date();
+
+- metody: getFullYear(), getMonth(), getDate(), getHours(), getMinutes(), , getMiliseconds(), getDay(), getTime()
+
+- są odpowiadajace im settery
+
+- toString(), toLocalString()
+
+- formatowanie daty: łączymy gettery
+
+- parsowanie daty: new Date("01-01-2012")
+
+### RegExp
+
+var regex = /a+/gi;
+
+n.replace(regex, "p");
+
+regex.test("kolejka");
+
+
+- obiekt:
+
+var regex = new RehExp("a+", "ig");
+
+var regex2 = RehExp("a+", "ig");
+
+
+### pozostałe obiekty
+
+
+
+
+## Obsługa wyjątków
+
+
 
 
 
