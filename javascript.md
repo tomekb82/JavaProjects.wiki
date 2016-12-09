@@ -221,10 +221,27 @@ var regex2 = RehExp("a+", "ig");
 
 ### pozostałe obiekty
 
-
+dokumentacja strona mozilla 
 
 
 ## Obsługa wyjątków
+
+try {
+   
+  searchDb();
+
+} catch (error){
+
+ console.dir(e); 
+
+ console.log(e.message();
+
+} finally {
+ 
+}
+
+
+
 
 
 
