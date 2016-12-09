@@ -1,8 +1,8 @@
-### dokumentacja
+## dokumentacja
 
 https://developer.mozilla.org/pl/docs/Web/JavaScript/Referencje/Obiekty/Array
 
-### podstawy
+## podstawy
 
 - zawsze dodawaj **var** przed nazwa zmiennej (inaczej globalna)
 
@@ -10,7 +10,7 @@ https://developer.mozilla.org/pl/docs/Web/JavaScript/Referencje/Obiekty/Array
 
 - **typeof** imie
 
-### pętle
+## pętle
 
 - for-in
 
@@ -20,7 +20,7 @@ https://developer.mozilla.org/pl/docs/Web/JavaScript/Referencje/Obiekty/Array
 
 `}`
 
-### obiekty
+## obiekty
 
 - odwołania: `person.lastname` lub `person[lastname]`
 
@@ -34,7 +34,7 @@ https://developer.mozilla.org/pl/docs/Web/JavaScript/Referencje/Obiekty/Array
 
 - porównywanie referencji do obiektów: `if(person === person2)`
 
-### tablice
+## tablice
 
 - arr.length
 
@@ -81,7 +81,7 @@ do funkcji sort przekazujemy metody, która może porównywać właściwości ob
 
 **map**: arr.map(function(value){return value*-1;});
 
-### funkcje
+## funkcje
 
 - **hoisting** - wynoszenie na górę zakresu gdzie zostałą zadeklarowana (dotyczy funkcji a nie zmiennych)
 
@@ -115,23 +115,33 @@ isNaN()
 
 parseFloat(), parseInt()
 
-### wbudowane obiekty javascript
+## wbudowane obiekty javascript
 
-#### String
+### String
 
 var n1 = new String("tekst") - zwrócony obiekt
 
 var n2 = String() - zwrócona wartość prymitywna
 
 n.length, 
+
 n[1], 
+
 n.charAt(1), 
+
 n.indexOf("r"), 
+
 n.replace("z", "na"), 
+
 n.slice(0,1),
+
 n.substr(0,1), 
+
 n.split(" "),
+
 n.toLowerCase()
+
+### Number
 
 
 
