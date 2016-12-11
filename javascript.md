@@ -249,6 +249,32 @@ throw {
 throw new Error("brak danych");
 
 
+## DOM
+
+var doc = document.querySelector("div");
+
+DOM API - umożliwia maniupulowanie drzewem DOM
+
+XMLHttpRequest API - umożliwia wysyłanie żądań do serwera
+
+Audio & Video API- umożliwia odtwarzanie audio i video bez pluginów
+
+Canvas API - umożliwia rysowanie grafiki 2d/3d
+
+File API - umożliwia odczytanie treści wybranych plików
+
+Geolocalization API - umożliwia pobieranie współrzędnych GPS urządzenia
+
+## obiekt window
+
+- globalny, najwyższy w hierarchi obiektów js
+
+
+
+
+
+
+
 
 
 
