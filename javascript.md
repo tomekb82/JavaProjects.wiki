@@ -267,11 +267,56 @@ Geolocalization API - umożliwia pobieranie współrzędnych GPS urządzenia
 
 ## obiekt window
 
+### globalny obiekt window
+
 - globalny, najwyższy w hierarchi obiektów js
 
+- zmienna bez *var* zostanie przypisana do window.zmienna
 
+- *confirm()* - czy użytkownik wyraża zgodę
 
+- *prompt("Jakie imię", "Podaj imię")* 
 
+### obiekt navigator
+
+- navigator lub window.navigator
+
+-  var isChrome = navigator.userAgent.match(/chrome/i);
+
+- appName, appVersion, platform, language, onLine
+
+### obiekt screen
+
+- przechowuje informacje o rozdzielczości ekranu
+
+- height, availHeight, 
+
+### obiekt location
+
+- window.location.host
+
+- window.location.href
+ 
+- window.location.reload() - odświeżenie strony
+
+- window.location.protocol - sprawdzenie protokołu (HTTP/HTTPS)
+
+- window.location.hash - przeskoczenie do elementu na stronie
+
+### setTimeout, setInterval 
+
+- var timeout = setTimeout(function(){}, 2000); - parametry: funkcja, czas w ms - po 2 sek wykona danę funkcję, zwraca uchwyt którą można przekazać do clearTimeout, wykonuje funkcję 1 raz
+
+- clearTimeout(timeout); - reset timeoutu
+
+- var interval = setInterval(function(){}, 1000ms) - pozwala wykonywać funkcję co pewien interwał czasowy - f.wykona się 
+co 1 sek., wielokrotnie
+
+- clearInterval(interval);
+
+- preferowane używanie setTimeout od setInterval - brak ryzyka zapełnienia kolejki(pamięci) w przypadku czasochłonnych operacji w funkcji obsługi
+
+## Wyszukiwanie elementów na stronie
 
 
 
