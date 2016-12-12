@@ -318,6 +318,32 @@ co 1 sek., wielokrotnie
 
 ## Wyszukiwanie elementów na stronie
 
+- **document** - najwyższy obiekt w obiektowym modelu danych
+
+- var container = document.**getElementById**("container");
+
+- document.**getElementsByName**("firstName") - zwraca obiekt tablicopodobny, ale nie tablicę
+
+- document.**getElementsByTagName**("p") - zwraca obiekt tablicopodobny
+
+- document.**getElementsByClassName**("text")
+
+- document.**querySelector**("h1") - zwraca tylko 1 element, podajemy selektory css
+
+- var form = document.**querySelector**("#myForm")
+
+- var submit = form.querySelector("button[type='submit']");
+
+- document.**querySelectorAll**("a");
+
+- document.all - zwraca wyszystkie elementy na stronie 
+
+- document.forms - zwraca wyszystkie formularze na stronie ,  pierwszy formularz: document.forms[0]
+
+- document.images - zwraca wyszystkie obrazki na stronie, 
+
+- document.links - zwraca wyszystkie linkina stronie
+
 
 
 
