@@ -490,6 +490,8 @@ var attrs = img.**attributes**;
 
 ## Praca z treścią na stronie
 
+### 
+
 container.**innerHTML** - zwraca zawartość tekstową kodu HTML
 
 para.**textContent** - pobiera tylko zawartość tekstową, bez znacznikow HTML
@@ -501,6 +503,27 @@ para.textContent = "nowa treść"
 container.**outerHTML** - zwraca cały element HTML
 
 container.outerHTML = "<div> dfd</div>";
+
+### formularze
+
+- odwołania do pól
+
+var form = document.querySelector("#myForm");
+
+form.firstName.value - zwraca wartość pola, typu String
+
+- ustawianie wartosci
+
+form.firstName.value = "Jacek"
+
+form.firstName.defaultValue
+
+
+## Manipulacja stylami CSS elementów
+
+## Geometria elementów HTML
+
+## Zdarzenia DOM
 
 
 
