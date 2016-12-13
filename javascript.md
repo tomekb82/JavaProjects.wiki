@@ -345,6 +345,43 @@ co 1 sek., wielokrotnie
 - document.links - zwraca wyszystkie linkina stronie
 
 
+## Tworzenie nowych elementów HTML
+
+### tworzenie elementów 
+
+- utworzenie div
+
+var div = document.createElement("div"); - zwraca referencje do obiektu
+
+- utworzenie obrazka
+
+var img = new Image();
+
+- dodawanie węzłów tekstowych
+
+var text = document.createTextNode("treść");
+
+### wstawianie elementów
+
+var lista = document.querySelector("#lista");
+
+var li = document.createElement("li"), text = document.createTextNode("Treść");
+
+li.**appendChild**(text); - dodanie tekstu do elementu li
+
+lista.appendChild(li); - dodanie elementu do listy
+
+lista.**insertBefore**(li, lista.querySelector("li:nth-child(2)")) - wstawienie elementu li przed drugi element
+
+lista.appendChild(lista.querySelector("li:first-child")) - przerzucenie pierwszego elementu na koniec
+
+
+### usuwanie elementów
+
+lista.**removeChild**(lista.querySelector(":last-child")) - usuniecie ostatniego elementu
+
+lista.**replaceChild**(li, lista.querySelector(":last-child")) - zamiana ostatniego elementu
+
 
 
 
