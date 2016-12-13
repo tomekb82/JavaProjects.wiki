@@ -383,6 +383,26 @@ lista.**removeChild**(lista.querySelector(":last-child")) - usuniecie ostatniego
 lista.**replaceChild**(li, lista.querySelector(":last-child")) - zamiana ostatniego elementu
 
 
+### tworzenie fragmentu dokumentu
+
+- jeżeli chcemy dodawać kilka elementów w pętli na stronie - dodawaj przez dodanie fragmentu, wtedy będzie efektywniej/wydajniej z punktu widzenia przeglądarki
+
+var dc = document.createDocumentFragment(); - obiekt do którego mozemy dodawać obiekty w pętli
+
+for(...){
+
+  var li = document.createElement("li");
+ 
+  li.appendChild(...);
+
+  dc.appendChild(li);
+
+}
+
+list.appendChild(dc); 
+
+
+### relacje między elementami
 
 
 
