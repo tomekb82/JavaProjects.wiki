@@ -404,6 +404,111 @@ list.appendChild(dc);
 
 ### relacje między elementami
 
+- pobieranie dzieci
+
+var children = list.childNodes;
+
+var elemetChildren = list.children; 
+
+- pobieranie piewszego elementu
+
+list.firstChild;
+
+list.firstElementChild;
+
+
+- pobieranie ostatniego elementu
+
+list.lastChild;
+
+list.lastElementChild;
+
+- pobieranie rodzeństwa
+
+firstElement.nextSibling
+
+firstElement.nextElementSibling;
+
+firstElement.previuosSibling
+
+firstElement.previousElementSibling;
+
+
+- odwołanie do rodzica
+
+secondElement.parentNode;
+
+secondElement.parentNode.removeChild(second);
+
+### zmiana atrybutu elementów
+
+var link = document.querySelector(".link");
+
+var href = link.**getAttribute**("href") - pobranie atrybutu href
+
+link.**setAttribute**("href", "http://onet.pl")
+
+link.**removeAttribute**("class");
+
+button.setAtttribute("disabled", true);
+
+button.removeAttribute("disabled");
+
+
+var im = document.createElement("img");
+
+img.src = "http://onet.pl";
+
+document.body.appendChild(img);
+
+var attrs = img.**attributes**;
+
+
+### zmiana klas CSS
+
+- dodawanie klas do elementów
+
+- link.**className** - zwrócenie nazw klas elementu
+
+- link.**classList.add**("red", "green");
+
+- link.classList.**remove**("red");
+
+- link.classList.**toggle**("green")
+
+- link.classList.**contains**("red")
+
+
+### inne właściwości elementów/węzłów
+
+- list.nodeType : 1- element, 3 - text, 8 -comment, 9 - document,11-fragment
+
+- list.nodeName : "UL", "LI"
+
+- element.nodeValue : 
+
+
+## Praca z treścią na stronie
+
+container.**innerHTML** - zwraca zawartość tekstową kodu HTML
+
+para.**textContent** - pobiera tylko zawartość tekstową, bez znacznikow HTML
+
+para.innerHTML = "<b>Nowa</b>"; 
+
+para.textContent = "nowa treść"
+
+container.**outerHTML** - zwraca cały element HTML
+
+container.outerHTML = "<div> dfd</div>";
+
+
+
+
+
+
+
+
 
 
 
