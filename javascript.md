@@ -518,10 +518,59 @@ form.firstName.value = "Jacek"
 
 form.firstName.defaultValue
 
+- elementy **select**
+
+<select name="subject">
+
+<option value="test">test</option>
+
+...
+
+form.subject.value
+
+- element checkbox
+
+form.remember.checked - sprawdzenie czy element wybrany
+
+- guzik
+
+form.querySelector("input[type='submit']").value - ustawiamy tekst na przycisku
 
 ## Manipulacja stylami CSS elementów
 
+var h1 = document.querySelector("h1"), containter = document.querySelector("#container"), p=container.quetSelectorAll("p"), link.querySekector("a");
+
+h1.style.color = "#ff0000";
+
+h1.style.fontSize = "20px";  // ["font-size"]
+
+container.style.cssText "width:6--px; margin: 0 auto;";
+
+- style dla każdego paragrafu w pętli
+
+for(var i=0; i < p.length; i++){
+
+ p[i].style.lineHeight = "30px";
+
+}
+
+- resetowanie stylu
+
+link.style.display = "block";
+
+link.style.display = "";
+
+parseInt(container.style.width)
+
+- pokaż wszystkie style wyliczone przez przeglądarkę
+
+window.getComputedStyle(h1).display 
+
+
 ## Geometria elementów HTML
+
+
+
 
 ## Zdarzenia DOM
 
