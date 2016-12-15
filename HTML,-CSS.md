@@ -292,4 +292,15 @@ margin-right: -3reml
 - ikony www: http://iconmonstr.com/  , www.iconfinder.com,  http://tympanus.net
 
 - weryfikacja HTML + CSS
+
+- CSS3
+
+.rodzic p
+
+.rodzic > p - wez tylko .rodzic p (dokładnie, bez innych elementów głębiej)
+
+div + pL wez kolejny,pojedynczy element po div p
+
+div ~ p - wez kolejne nastepne po div p
+
 http://jsfiddle.net/
