@@ -601,9 +601,104 @@ window.scrollTo(0, 200) - przeskalowanie
 
 window.scrollBt(0,-100) - przeskalowanie o 100 do góry (względne)
 
+
 ## Zdarzenia DOM
 
 
+### typy zdarzeń
+
+- UI events
+
+load - cała treść pobrane na stronie, 
+
+unload - wyjście ze strony, 
+
+resize - zmiana rozmiaru strony,
+
+scroll - scrollowanie okna
+
+- document events
+
+readystatechange
+
+DOMContentLoaded
+
+- form events - zdarzenia na formularzach
+
+change
+
+select
+
+submit - wyslij formularz
+
+reset - reset pola formaularz przycicksiem
+
+- focus events
+
+blur
+
+focus
+
+- mouse events
+
+click
+
+dbclick
+
+mousedown
+
+mouse up
+
+mouseenter
+
+mouseleave
+
+mouseover
+
+mousemove
+
+- keyboard event
+
+keydown
+
+keyup
+
+
+- informacje o zdarzeniu
+
+target
+
+współrzędne myszy
+
+wciśnięty klaswisz
+
+ilość pobranych danych
+
+poprzednia wartość
+
+
+### Przypisywanie i usuwanie zdarzeń
+
+- przypisywanie **NIEZALECANE** - mieszamy zapis js z HTML
+
+<button id="btn" onClick="sayHello();">Kliknij mnie </button>
+
+- mniej zalecane, ale lepsze niż powyższe: można przypisać tylko jedno zdarzenie, nie można kilku zdarzeń przypiswaćdo jednego elementu 
+
+btn2.onclick = sayHello;
+
+- ZALECANE: można przypisać kilka funkcji do przycisku tego samego typu
+
+btn3.**addEventListener**("click", sayHello, false) - przypisywanie do przycisku zdarzenia click, wywołanie sayHello
+
+btn3.**addEventListener**("click", sayHello2, false) 
+
+
+- usuwanie zdarzen
+
+btn2.click = null
+
+btn3.removeEventListener("click", sayHello, false) - usunięcie jednego zdarzenia, aby móc usunąć musimy mieć referencje do funkcji (dla anonimowych nie zadziała
 
 
 
