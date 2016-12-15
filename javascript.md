@@ -569,8 +569,37 @@ window.getComputedStyle(h1).display
 
 ## Geometria elementów HTML
 
+- element.offsetTop, element.offsetLeft - względem rodzica (który ma position relative)
+
+- element.offsetParent
+
+- element.getBoundingClientRect() - zwraca obiekt ze współrzednymi
+
+- document.elementFromPoint(400, 200) - sprawdzenie co jest w danym miejscu
+
+- element.offsetWidth, element.offsetHeight
+
+- element.getBoundingClientRect().width(), element.getBoundingClientRect().height() - podaje wartosci po przeskalowaniu (transform:scale(0.5))
+
+- conainter.clientWidth, conainter.clientHeight - padding dodany ale border juz nie
+
+- window.innerWidth, window.innerHeight - pobiera szerokość/wysokość okna przeglądarki
+
+- element.scrollWidth, element.scrollHeight
 
 
+- zmiana pozycji suwaków
+
+element.scrollTop - ile od góry zescrollowaliśmy
+
+element.scrollLeft - ile od lewej zescrollowaliśmy
+
+wartości te można ustawiać
+
+
+window.scrollTo(0, 200) - przeskalowanie
+
+window.scrollBt(0,-100) - przeskalowanie o 100 do góry (względne)
 
 ## Zdarzenia DOM
 
