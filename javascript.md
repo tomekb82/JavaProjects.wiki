@@ -700,6 +700,160 @@ btn2.click = null
 
 btn3.removeEventListener("click", sayHello, false) - usunięcie jednego zdarzenia, aby móc usunąć musimy mieć referencje do funkcji (dla anonimowych nie zadziała
 
+### obiekt event i target
+
+btn.onclick = function(event){
+
+  console.log(event.target);
+
+  event.target.setAttribute("disabled", true);
+
+}
+
+- element.target - odwołanie do elementu, przycisku
+
+### bubbling
+
+- występuje kiedy przypisujemy zdarzenia
+
+- jezeli zarejestrujemy zdareniu na przycisku oraz jego rodzicu to zostanie ono dla obu wywołane
+
+- jak się przed tym zabezpieczyć: dodajemy w guziku ponizszy kod
+
+e.stopPropatation(); - ni chcemy aby jakieś zdarzenia na rodzicach były wykonywane
+
+
+**stopPropagation()** - zabezpiecza tylko dla rodziców
+
+**stopImmediatePropagation()** - zabezpiecza wszelkie wywołania przez wykonaniem, również inne przypisane na guziku, nie wywoła się na tym samym przycisku
+
+- nie każde zdarzenia bąbelkują do góry
+
+- bubbling idzie w górę w strukturze
+
+### capturing
+
+- trzeci parametr w addEventListener: true/false
+
+- **capturing** - najpierw zdarzenie idzie od góry **w dół** i z powrotem w górę (bubbling)
+
+- wymuszamy od razu wywołanie od rodzica w dół
+
+- po kliknięciu mamy fazę capturing, później bubbling
+
+- event.eventPhase: 1- capturing, 2 - on target, 3- bubbling
+
+
+### zapobieganie domyślnej akcji przeglądarki
+
+- dodajemy w obsłudze zdarzenia
+
+event.preventDefault()
+
+- przykładowo na polu formaularza:
+
+form.addEventListener("submit", function(e) {
+
+
+if(this.firstName.value === ""){
+
+   e.preventDefault();
+
+   alert("Wpisz swoje imie);
+}
+
+}, false);
+
+
+- zabezpieczenie przed wpisaniem w polu litery 'a'
+
+form.querySelector("#firstName").addEventSelector("keypress", function(e){
+
+  if(String.fromCharCode(e.charCode) === "a"){
+  
+    e.preventDefault();
+
+  }
+
+
+}, false);
+
+
+- pokaz ukryta wiadomosc
+
+link.onClick = function(e) {
+
+  e.preventDefault();
+
+  var message = document.querySelector(e.target.hash);
+
+  message.styl.display = "block";
+
+  return false;
+
+}
+
+
+### zdarzenie DomContentLoaded i load
+
+- jeżeli dołączamy skrypty w head (nienajlepsza praktyka) wtedy w momencie pobrania skryptu
+wywołuje go i cześć rzeczy może jeszcze nie istnieć: 2 rozwiązania - przy
+
+- przypisanie zdarzenia DomContentLoaded - wykona się po załadowaniu struktury strony, ale nie czekamy na pobranie arkuszy i obrazków
+
+document.addEventListener("DomContentLoaded", function(e){
+
+  console.log(h1.textContent);
+
+, false);
+
+- zdarzenie load na obiekcie window - czeka na załadowanie wszystkiego na stronie (łącznie z obrazkami)
+
+window.addEventListener("load", function(e){
+
+   var img = document.querySelector("img");
+
+   console.log(img.offsetWidth);
+
+}, false);
+
+
+## Debugowanie kodu
+
+### typy błędów
+
+- Error - ogólna klasa błędu: throw new Error()
+
+- EvalError - błąd zwracany z eval, której nie używaj
+
+- RangeError - podany liczbowy parametr poza poprawnym zakresem
+
+- ReferenceError - próbujemy podstawić nieistniejącą referencję
+
+- SyntaxError - błąd składniowy js
+
+- TypeError - użycie zmiennej/parametru nieodpowiedniego typu
+
+- URIError - zły argument funkcji encodeURI, decodeURI
+
+### debugowanie
+
+$$("h1") to samo co document.querySelector("h1")
+
+$0 - referencje to samo co document.querySelector() po zaznaczeniu w firebugu
+
+clear() - czysci konsole
+
+
+
+
+
+
+
+
+
+
+
 
 
 
