@@ -845,6 +845,90 @@ $0 - referencje to samo co document.querySelector() po zaznaczeniu w firebugu
 clear() - czysci konsole
 
 
+## Triki
+
+### konwersja prawda/fałsz
+
+- bang bang - konwersja dowolnej wartosci na prawde lub falsz
+
+var txt = ""
+
+if (!!txt === false){
+
+}
+
+### warunkowe przypisanie wyrażen
+
+zamiast
+
+name = name ? name : "nieznajomy"
+
+można krócej
+
+name = name || "Nieznajomy"
+
+### generowanie powtarzajacego ciagu znakow
+
+- zmiast robienia w petli mozna lepiej:
+
+var text = (new Array(101)).join("-");
+
+### odwrócenie tekstu
+
+text.split("").reverse().join("")
+
+### warunkowe wywołanie funkcji
+
+window.sayHello && sayHello()
+
+### zwracanie wiele wartości z funkcji
+
+function getValues(){
+
+var obj = {
+
+}
+
+var id = 2342;
+
+return [obj, id];
+
+}
+
+var values = getValues(), data = values[0], id = values[1];
+
+### etykietowanie pętli
+
+mainLoop: for(){}
+
+break mainloop; // przerwie główną pętle, mimo że break w wewnętrznej pętli
+
+### losowe tasowanie tablicy
+
+arr.sort(function(a,b){
+ 
+  var random1 = Math.round(Math.random()*(10-1) + 1),
+    
+      random2 = Math.round(Math.random()*(10-1) + 1);
+
+   return random1 - random2;
+}
+
+### powiększenie pierwsze litery tekstu
+
+function capitalize(text){
+
+return text.chatAt(0).toUpperCase() + text.slice(1);
+
+}
+
+
+### porównanie dwóch dat
+
+var date1 = new Date(2015 ,3 ,23), date2 = new Date();
+
+date1.getTime() === date2.getTime()
+
 
 
 
