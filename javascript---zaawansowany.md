@@ -142,3 +142,40 @@ Array.prorotype = {}
 
 
 ### problemy z THIS
+
+- zabezpieczenie przed brakiem 'new'
+
+        function Shape(params){
+            if(!(this instanceof Shape){
+                return new Shape(params);
+            }
+        }
+
+
+### metody .call oraz .apply
+
+- metody dostępne na każdej funkcji (zdefiniowane w Function)
+
+- call - możemy 'pożyczać' funkcje dostępne gdzieś indziej
+
+- wywołanie call() bez parametrów wywołuje na obiekcie globalnym
+
+        sayHello() === sayHello.call();
+
+- wywołanie call() - nie trzeba definiowac metody w obiekcie, mozna ja wywolac przez call() na tym obiekcie
+
+        function sayHello(text){
+            return text + this.firstName;
+        }
+
+        var person = {
+            firstName = "ala;
+
+        }
+    
+        sayHello.call(person, "witaj");
+       
+- pożyczamy metodę forEach z Array na pseudo-tablicy
+
+        Array.prototype.forEach.call(elems)        
+
