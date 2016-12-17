@@ -8,9 +8,9 @@
 
         Person.prototype
 
-       {
-           constructor: function Person(){}
-       }
+        {
+            constructor: function Person(){}
+        }
 
 - każda funkcje posiada obiekt prototype
 
@@ -20,15 +20,15 @@ Array.prorotype = {}
 
 - łańcuch prototypów: Object.prototype -> Array, Number, String, Function,Boolean,Date,RegExp
 
-- dir(arr), dir(Array.prototype), dir(Object.prototype) - sprawdz obiekt arr
+- sprawdz obiekt arr 
+        dir(arr), dir(Array.prototype), dir(Object.prototype) 
 
 - arr.consructor === Array, metoda contructor wyszukiwana w prototypue (tutaj w Array), wowołujemy na konretnym utworzonym obiekcie arr a nie np. na obiekcie Array
 
 - Array.prototype - dostepne na funkcjch, na konstruktorze, 
 
 - ([]).__proto__ - jeżeli chcemy do prototypu odwołać się na utworzonym już obiekcie instancji
-
-([]).__proto__ === Array.prototype === ([]).constructor.prototype === Object.getPrototypeOf(arr)
+        ([]).__proto__ === Array.prototype === ([]).constructor.prototype === Object.getPrototypeOf(arr)
 
 
 - sprawdzenie czy obiekt jest prototypem innego obiektu
