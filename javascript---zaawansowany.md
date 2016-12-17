@@ -4,14 +4,13 @@
 
 - tylko funkcje mają prototyp
 
-function Person(){};
+        function Person(){};
 
-Person.prototype
+        Person.prototype
 
-{
-
-constructor: function Person(){}
-}
+       {
+           constructor: function Person(){}
+       }
 
 - każda funkcje posiada obiekt prototype
 
@@ -34,7 +33,7 @@ Array.prorotype = {}
 
 - sprawdzenie czy obiekt jest prototypem innego obiektu
 
-Array.prototype.isPrototypeOf(arr)
+        Array.prototype.isPrototypeOf(arr)
 
 ### tworzenie własnych konstruktorów
 
@@ -44,11 +43,10 @@ Array.prototype.isPrototypeOf(arr)
 
 ** po wywołaniu operatora new na funkcji zawsze zwracany jest 'object' **
 
-function Person(){   // funkcja, tylko na funkcji możesz użyć operatora new
-
-}
-
-var person1 = new Person(); // typeof person1  -> object
+        function Person(){   // funkcja, tylko na funkcji możesz użyć operatora new
+        }
+        
+        var person1 = new Person(); // typeof person1  -> object
 
 - zapis właściwości do obiektu
 
@@ -57,7 +55,7 @@ var person1 = new Person(); // typeof person1  -> object
             this.nazwisko = nazwisko;
         }
 
-var person1 = new Person("Jan", "Kowalski");
+        var person1 = new Person("Jan", "Kowalski");
 
 
 
