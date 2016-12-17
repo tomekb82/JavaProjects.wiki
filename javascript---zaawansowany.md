@@ -175,7 +175,60 @@ Array.prorotype = {}
     
         sayHello.call(person, "witaj");
        
-- pożyczamy metodę forEach z Array na pseudo-tablicy
+- pożyczamy metodę forEach z Array na pseudo-tablicy, wykonujemy na obiekcie elems, funkcja forEach przyjmuje jako parametr funkcje wiec ja przekazujemy
 
-        Array.prototype.forEach.call(elems)        
+        Array.prototype.forEach.call(elems, function(elem){
+            elem.styl.color = red;
+        });     
+
+lub krócej ale trochę mnie wydajnie
+
+        [].forEach.call(elems, function(elem){
+            elem.styl.color = red;
+        });   
+
+- funkcja apply() - różni się od call() tym, że 2 i kolejnymi parametrami nie są parametry ale ich tablica, przyjmuje this oraz tablicę z parametrami
+
+        sum.apply(this, [2,3,4])  <---> sum.call(this, 2,3,4)
+
+- call i apply wykonują funkcje
+
+### metoda .bind
+
+- dostępna dla funkcji, podobnie jak dla call jako pierwszy parametr przekazujemy this
+
+- nie wykonuje od razu funkcji jak call/apply ale zwraca nową kopię funkcji przypisanę do hello,
+której możemy przypisać paramtery
+
+        var hello = sayHello.bind(person, "witaj")
+
+i wywołanie:
+
+        hello();
+
+lub 
+        var hello = sayHello.bind(person);
+
+i wywołanie - można w ten sposób przekazać parametr
+
+        hello("witaj");
+
+- można samemu napisać funckę bind: ma zwracać funkcję, po jej wywołaniu wywołuje funkcję podaną jako parametr, jako parametry podajemy tez obiekt i parametry wywołania funkcji
+
+        function bind(fn, obj){
+
+            var args = Array.prototype.slice.call(arguments, 2); // pożyczamy metodę slice z Array
+
+            return function(){
+
+                fn.apply(obj, args);
+            };        
+        }
+
+        var hello2 = bind(sayHello, person, "witaj");
+
+
+## Domknięcia (clousers)
+
+
 
