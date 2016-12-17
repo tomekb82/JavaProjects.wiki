@@ -228,7 +228,59 @@ i wywołanie - można w ten sposób przekazać parametr
         var hello2 = bind(sayHello, person, "witaj");
 
 
-## Domknięcia (clousers)
+## Domknięcia (closures)
+
+- funkcje mają dostęp do zmiennych tam gdzie zostały zdefiniowane, a nie tam gdzie są wywoływane
+
+- przykład: nie ma dostępu do zmiennej counter poza funkcją fireXTimes
+
+        function fireXtimes(fn, x){
+
+            var counter = 0;
+
+            if(++counter > x){
+                throw new Error("Przekroczono max liczbe wywolan");
+            }else{
+                fn(counter);
+            }
+        }
+
+        var fire3times = fireXtimes(function(c){
+            console.log("Wywołan po raz " + c);
+        }, 3);
+
+        fire3times();
+        fire3times();
+        fire3times();
+        fire3times();
+
+### prywatność w js
+
+- realizowana przez domknięcie - zamknięcie sekcji w funkcji anonimowej
+
+        var person = (function(){
+             var _firstName = "tomek" // zmienna prywatne, lokalne
+
+            return {  // zwracamy obiekt z funkcji (wzorzec MODEL)
+                getName: function(){
+                    return _firstName;
+                },
+                setName: function(firstName){
+                    _firstName = firstName || _firstName;
+                }
+            }
+        })();
+
+- kolejny przykład tylko z obiektem - nie można tutaj zastosować metody w prototypie bo trzeba by użyć THIS do odwołania się do właściwości obiektu (prototyp nie ma dostępu do zmiennych!)
 
 
+** metoda musi być zapisana na stałe w obiekcie a nie w prototypie**
 
+        function Person(firstName, lastName){
+            var _firstName = firstName,    // zmienne bez THIS
+                _lastName = lastName;
+
+            this.getName = function(){
+                return _firstName + " " + _lastName;
+            }; 
+        }
