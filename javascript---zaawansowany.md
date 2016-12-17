@@ -78,7 +78,25 @@ Array.prorotype = {}
 
 ### dziedziczenie wielokrotne
 
+- **nie odwołuj się do właściwości obiektu zaczynających się od "_" - to właściwości prywatne**
 
+        this._name = "";
+
+- metoda **reduce** na tablicy - obliczenie sumy wartości
+
+        arr.reduce(function(preVal, val){
+            return preVal + val;
+        })
+
+- przykład dziedziczenia - "pożyczenie konstruktora"
+
+        function Rectangle(sideLengths){
+          Shape.call(this, [sideLengths[0], sideLengths[1], sideLengths[0], sideLengths[1]]; // przekaż tablicę do obiektu Shape, this wskazuje na Rectangle
+        }
+
+- dodanie dziedziczenia metod - tworzymy nowy obiekt
+
+        Rectangle.prototype = Object.create(Shape.prototype); 
 
 
 
