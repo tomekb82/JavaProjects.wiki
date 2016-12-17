@@ -98,5 +98,47 @@ Array.prorotype = {}
 
         Rectangle.prototype = Object.create(Shape.prototype); 
 
+### metoda .toString()
+
+- każdy obiekt w js ma metode toString()
+
+        ([1,2]).toString()
+
+- implementacja
+
+        Shape.prototypr.toString = function(){
+            return "[object + " this._name + "]";
+        }
 
 
+### rozszerzania wbudowanych obiektów
+
+- generalnie nie powinniśm rozszerzać wbudowanych obiektów, bo możemy zaskoczyć innych ze dodaliśmy nową funkcjonalność do bazówki
+
+        Nodelist.prototype.forEach = function(callback){
+            for(var i=0; i < this.length; i++){
+                callback(this[i]);
+            }
+        }
+       
+        var elems = document.querySelector("li");
+        elems.forEach(function(elem){
+            elem.style.color = '#ff0000'
+        });
+
+### operator 'in' oraz meroda 'hasOwnProperty'
+
+- sprawdzenie czy w jakimś obiekcie istnieje jakaś właściwość/metoda
+
+        if("firstName" in person){...}
+
+- jeżeli właściwości obiektu są oznaczone jako **nonenumerable** - nie są wyśwetlane w pętli for-in po właściwościach obiektu
+
+        for(var key in person){}
+
+- metoda zwraca tylko własne obiekty bez tych z prototypu
+
+        if(person.hasOwnProperty(key)){}
+
+
+### problemy z THIS
