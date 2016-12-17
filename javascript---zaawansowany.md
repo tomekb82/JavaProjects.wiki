@@ -43,7 +43,7 @@ Array.prorotype = {}
 
 **tylko na funkcji możesz użyć operatora 'new'**
 
-** po wywołaniu operatora new na funkcji zawsze zwracany jest 'object' **
+**po wywołaniu operatora new na funkcji zawsze zwracany jest 'object'**
 
         function Person(){   // funkcja, tylko na funkcji możesz użyć operatora new
         }
@@ -58,6 +58,26 @@ Array.prorotype = {}
         }
 
         var person1 = new Person("Jan", "Kowalski");
+
+- sprawdzenie typu obiektu
+
+        person1 instanceof Person
+        [] instanceof Array
+
+
+### korzystanie z prototypu
+
+- warto wynosić wspólne funkcje do prototypu aby oszczędzać zajętość miejsca dla obiektów
+
+- przypisanie metody do prototypu, tylko raz definiujemy funkcję w pamięci
+
+        Person.prototype.sayHello(){
+          return this.firstName;
+        }
+
+
+### dziedziczenie wielokrotne
+
 
 
 
