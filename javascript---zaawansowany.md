@@ -274,7 +274,7 @@ i wywołanie - można w ten sposób przekazać parametr
 - kolejny przykład tylko z obiektem - nie można tutaj zastosować metody w prototypie bo trzeba by użyć THIS do odwołania się do właściwości obiektu (prototyp nie ma dostępu do zmiennych!)
 
 
-**metoda musi być zapisana na stałe w obiekcie a nie w prototypie**
+**metoda musi być zapisana na stałe w obiekcie a nie w prototypie (ograniczenie w js jeśli chodzi o hermetyzacje)**
 
         function Person(firstName, lastName){
             var _firstName = firstName,    // zmienne bez THIS
