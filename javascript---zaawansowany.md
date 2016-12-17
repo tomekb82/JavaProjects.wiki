@@ -1,5 +1,16 @@
 ## Dziedziczenie prototypowe
 
+- tylko funkcje mają prototyp
+
+function Person(){};
+
+Person.prototype
+
+{
+
+constructor: function Person(){}
+}
+
 - każda funkcje posiada obiekt prototype
 
 Array.prorotype = {}
