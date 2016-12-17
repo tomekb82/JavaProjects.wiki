@@ -284,3 +284,53 @@ i wywołanie - można w ten sposób przekazać parametr
                 return _firstName + " " + _lastName;
             }; 
         }
+
+
+## JSON
+
+- zmiana na JSON (wysyłamy na serwer)
+
+        var personJson = JSON.stringify(person)
+
+- formatowanie - dodaj ilość wcięć
+
+        var personJson = JSON.stringify(person, null, 4)
+
+- **json nie przenosi funkcji**
+
+- konwersja do obiektu JS
+
+        var person2 = JSON.parse(personJson)
+
+### serializacja/deseralizacja obiektów
+
+- definicja funkcji okreslającej co i jak chcemy serializowac
+
+        JSON.stringify(person, function(k,v){
+             
+            if(k[0] === "_"){ // nie chcemy serializowac zmiennych prywatnuch
+                return undefined;
+            }
+            if(v instanceof RegExp){
+               return v.source;
+            }
+            return v;
+        })}
+
+- dodanie do prototypu metody toJSON
+
+        RegExp.prototype.toJSON = function(){
+          return this.source;
+        }
+
+- parsowanie daty
+
+        JSON.parse(personJson, function(k,v){
+            if(k="birthday"){
+               return new Date(Data.parse(v));
+            }
+            if(k="zip"){
+                return new RegExp(v);
+             }
+            return v;
+        });
