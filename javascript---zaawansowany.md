@@ -48,7 +48,19 @@ function Person(){   // funkcja, tylko na funkcji możesz użyć operatora new
 
 }
 
-var person1 = new Person();
+var person1 = new Person(); // typeof person1  -> object
+
+- zapis właściwości do obiektu
+
+    function Person(imie, nazwisko){
+
+        this.imie = imie;
+
+        this.nazwisko = nazwisko;
+    }
+
+var person1 = new Person("Jan", "Kowalski");
+
 
 
 
