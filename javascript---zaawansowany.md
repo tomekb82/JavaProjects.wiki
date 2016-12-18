@@ -423,4 +423,6 @@ nie pozwala wysłać AJAX do innych domen
 
 ### wysyłanie danych
 
+
+
 ### śledzenie postępu      
