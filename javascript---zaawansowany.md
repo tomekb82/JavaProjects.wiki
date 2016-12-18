@@ -393,5 +393,34 @@ nie pozwala wysłać AJAX do innych domen
         
         xhr.readyState // 0 - unsent, 1 - opened, 2 - headers received, 3 - loading, 4 - done
 
+        xhr.open("GET", "o-nas.html", true); // otwarcie połączenia
 
-        xhr.open("GET", "o-nas.html", true) // otwarcie połączenia
+        xhr.send(null);
+
+        xhr.response
+
+### obsluga zdarzeń  
+
+- rejestrujemy między xhr open i send
+
+        xhr.onreadystatechange = function(e){
+            
+            if(this.readyState === 4 && this.status === 200){
+                console.log(this.reponse);
+            }
+        }
+
+- inne zdarzenia
+
+        xhr.onloadstart
+        xhr.onprogress
+        xhr.onabort
+        xhr.onerror
+        xkr.onload
+        xhr.ontimeout
+        xhr.onloadend
+
+
+### wysyłanie danych
+
+### śledzenie postępu      
