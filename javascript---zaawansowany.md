@@ -334,3 +334,64 @@ i wywołanie - można w ten sposób przekazać parametr
              }
             return v;
         });
+
+
+## AJAX
+
+### HTTP
+
+ - statusy :
+
+1xxx -informacyjne
+
+2xxx - statusy operacji
+
+3xxx - przekierowania 
+
+4xxx błędy po stronie klienta
+
+5xxx - błędy po stronie serwera
+
+
+### Ajax
+
+- obiekt w przeglądarce pozwalający ASYNCHRONICZNIE wysyłać i odbierać żądania do serwera
+
+- asynchronicznie - nie blokuje serwera od wykonywania innych operacji
+
+- zalety: 
+
+nie trzeba przeładowywać całej strony, wysyłamy doserwera tylko konkretnych informacji - oszczędzamy pasmo sieciowe
+
+wczytujemy dane tylko wtedy gdy są potrzebne (lazy-loading), np. załadowanie zakładek tylko jeżeli potrzebne
+
+
+### Same origin policy && Cors
+
+- **Same origin policy** - reguła tego samego pochodzenie (protokół + host + port), blokuje witryny z innego pochodzenia
+
+w iframe osadzamy inne strony (link do fb, youtube) - strona z innego serwera
+
+        <iframe id="fb">
+
+        fb.contentWindow
+        fb.contentDocument
+
+nie pozwala wysłać AJAX do innych domen
+
+- **CORS** - technika pozwalajaca obejsc mechanizm 'Same origin policy', dzieki czemu możemy wysyłac zapytania AJAX do innych domen, osadzać fonty przez @font-face
+
+-- serwer odsyła nagłówek 'Access-Control-Allow-Origin: *'
+
+- zmieniamy na iframie
+
+        document.domain = "domena.com";
+
+### wysyłanie żądania
+
+        var xhr = new XMLHyypRequest();
+        
+        xhr.readyState // 0 - unsent, 1 - opened, 2 - headers received, 3 - loading, 4 - done
+
+
+        xhr.open("GET", "o-nas.html", true) // otwarcie połączenia
