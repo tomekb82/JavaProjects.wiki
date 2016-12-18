@@ -423,6 +423,53 @@ nie pozwala wysłać AJAX do innych domen
 
 ### wysyłanie danych
 
+- żądanie POST
+
+        <form action = "" method = "POST">
+
+do xhr trzeba dodać nagłówki
+
+        xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded); // nie wolno ustawiac jezeli korzystasz z FormData
+        xhr.send("firstName=Ala&lastname=Kowalska");    //lepiej przez FormData
+
+- obiekt FormData - dodajemy dane
+
+        var data = new FormData();
+        data.append("firstName", "jan");
+        data.append("lastName", "kowalski");
+        xhr.send(data);
+
+** NIE TRZEBA wyedy dodawac nagłowka Content-Type **
 
 
 ### śledzenie postępu      
+
+- html
+        <progress id="download" max="100" value="0"> </progress>
+
+- zdarzenie  - interesują nas 2 właściwości: loaded/ total
+
+śledzenie pobierania
+
+        xhr.onprogress = function(e){
+            if(e.lengthComputable){
+                var percent = (e.loaded/ e.total) * 100;
+
+                dprogress.value = percent;
+            }
+        }
+
+
+lub śledzenie wysyłania
+
+        xhr.upload.onprogress = function(e){
+             if(e.lengthComputable){
+                var percent = (e.loaded/ e.total) * 100;
+
+                uprogress.value = percent;
+             }
+        } 
+
+### biblioteka Ajax
+
+
