@@ -482,3 +482,5 @@ lub śledzenie wysyłania
 - naglowek: Set-Cookie - ustawiany przez serwer, przegladarka wie ze ma ustawic sobie cookie
 
 - limit rozmiaru: 4kB
+
+- mechanizm ciasteczek wykorzystywany glownie do weryfikacji zalogowania uzytkownika w systemie (serwer wie czy user zostal zalogowany, przechowuje ciastko w bazie danych o powiazuje z uzytkownikiem)
