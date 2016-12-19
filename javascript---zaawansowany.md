@@ -473,3 +473,12 @@ lub śledzenie wysyłania
 ### biblioteka Ajax
 
 
+## Ciasteczka (cookies)
+
+- to male pliki tekstowe przechowywane po stronie klienta i wysylane do serwera z kazdym zadaniem HTTP
+
+- powstale bo HTTP jest bezstanowy - serwer nie moze okreslic czy kolejne zadania pochodza z tej samej przegladarki
+
+- naglowek: Set-Cookie - ustawiany przez serwer, przegladarka wie ze ma ustawic sobie cookie
+
+- limit rozmiaru: 4kB
