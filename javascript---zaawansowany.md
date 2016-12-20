@@ -524,5 +524,19 @@ lub śledzenie wysyłania
         setCookie("fistName", "Jan");
 
 
+- odczytywanie ciasteczek
 
+        function getCookie(name){
+            if(!document.cookie) return null;
+
+            var arr = document.cookie.split(/; */),
+                cookies = {};
+
+           arr.forEach(function(cookie){
+               cookie = cookie.split("=");
+               cookies[cookie[0]] = decodeURIComponent(cookie[1]);
+           });
+
+           return cookies[name
+        }
 
