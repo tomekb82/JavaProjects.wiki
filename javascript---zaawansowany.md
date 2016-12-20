@@ -484,3 +484,12 @@ lub śledzenie wysyłania
 - limit rozmiaru: 4kB
 
 - mechanizm ciasteczek wykorzystywany glownie do weryfikacji zalogowania uzytkownika w systemie (serwer wie czy user zostal zalogowany, przechowuje ciastko w bazie danych o powiazuje z uzytkownikiem)
+
+- serwer zwykle ustawia ciasteczka (czasami tylko klient), serwer ustawia nagłówek 'Set-Cookie'
+
+- pobieranie ciasteczek z js
+
+        document.cookie
+
+
+
