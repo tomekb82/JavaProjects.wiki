@@ -537,6 +537,13 @@ lub śledzenie wysyłania
                cookies[cookie[0]] = decodeURIComponent(cookie[1]);
            });
 
-           return cookies[name
+           return cookies[name] || null;
         }
+
+- local storage - lepszy sposob na zapis danych klienta (po stronie klienta), jezeli nie ma potrzeby wyslac ich za kazdym razem do serwera
+
+
+
+## Wyrazenia regularne
+
 
