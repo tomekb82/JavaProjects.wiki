@@ -32,6 +32,7 @@
 ## gready vs non-gready
 
        *? - lazy, no gready
+       /\*\*(.+?)\*\*/g       
 
 ## kotwice
 
@@ -44,14 +45,75 @@
 
         ()  /^.+\.(docx?|pdf|xls?)$/igm
 
-         (www\.) ?    - www. moze byc ale nie musi
+        (www\.) ?    - www. moze byc ale nie musi
 
 kwantyfikatory odwoluja sie do grupy
 
 ## lookahead
 
+        ?=  - positive lookahead - tylko jezeli po operatorze warunek jest spelniony, to zaznacz pierwsza czessc /.+(?=\.(jpe?g|gif|png)$)/igm - wyszukanie tylko nazw plikow
+        ?!  - negative lookahed - tylko jezeli po operatorze warunek nie jest spelniony wyswietl pierwsza czesc
+
+## przewchwytywanie fragmentw tekstu
+
+realizowane przez uzycie grupowanie () i odwolywanie przez $1, ...$n do poszczegolnych grup
+
+        ?: - oznaczenie grupy jako nieprzechytywanej (nie brana pod uwage dla $)
+        
+## backreference
+
+        \1 /<(div|span|p)>(.+)<\/\1>/
+
+## metoda .exec
+
+        var regex = new RegExp("\\w+@(\\w+\\.\\w{2,4})", "g"); // konieczne dodanie escapowania
+        var regex  = /\w+@(\w+\.\w{2,4})/gi;
+
+         var search = regex.exec(p.textContent); 
+
+         search.index, search.input 
+
+## metoda .test
+
+         regex.test()
+
+## metoda .match
+
+metoda na stringu
+
+         var search = p.textContent.match(regex);  //dziala identycznie jak .exec
+
+## metoda .search
+
+         string.search(regex);
+
+## metoda .replace
+
+- w replace mozna korzystac z $n
+        
+         p.textContent.replace(regex, "<b>$1</b")
+
+         p.textContent.replace(regex, function(match, p1, offset,string){
+         })
 
 
+## metoda .split
+
+        split(regex)
+
+
+
+
+
+
+
+
+
+        
+
+
+
+  
 
 
 
