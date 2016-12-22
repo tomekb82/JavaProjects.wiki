@@ -546,4 +546,19 @@ lub śledzenie wysyłania
 
 ## Wyrazenia regularne
 
+- www: www.regexr.com
+
+- przykłady:
+
+        [lro] - jeden z 3 znaków
+        . - jeden dowolny znak (oprócz nowego wiersza)
+        \w - dowolny znak alfanumeryczny (litery, cyfry, podreśliniki)
+        \W - odwrotność \w : spacje 
+        \d - liczba
+        \D - odwrotność  - niecyfry
+        \s - białe znaki (tab, spacja, enter)
+        \S - odwrotność \s 
+        [^ore] - żaden znak z zestawu nie moze być dopasowany
+   
+
 
