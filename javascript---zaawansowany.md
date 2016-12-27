@@ -594,8 +594,11 @@ lub śledzenie wysyłania
 
         div.constains(p)
 
-#### ładowanie obrazków w tle
+### ładowanie obrazków w tle
 
+// todo: przepisac przyklad
+
+### wyłączanie arkusza stylów
 
 
         
