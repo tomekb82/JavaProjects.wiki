@@ -569,7 +569,35 @@ lub śledzenie wysyłania
 
 ## Delegacja zdarzeń DOM
 
+-  dodanie zdarzenia do artykułu (el.nadrzędnego) zamiast do paragrafów(dzieci), bo będzie problem z podpinaniem zdarzeń bo element paragrafu nie został jeszcze dodany - dlatego ważne jest delegowanie zdarzeń 
+
+- obiekt musi istnieć w momencie przypisywania zdarzeń 
+
+- delegowanie zdarzen: 
+
+1) optymalizacja (nie trzeba dodawac zdarazen dla wszystkich elementow) , 
+
+2)wykonywanie zdarzenia do elementów nieisntiejacych w momencie przypisywanie zdarzenia:
+
 
 ## Triki
+
+### największy element tablicy
+
+        var max = Math.max.apply(this, numbers);
+
+### konwersja obiektów tablico-podobnych na tablice
+
+        var args = Array.prototype.slice.call(arguments, 0);
+
+### sprawdzenie czy jakiś element znajduje się w innym elemencie w drzewie DOM
+
+        div.constains(p)
+
+#### ładowanie obrazków w tle
+
+
+
+        
 
 
