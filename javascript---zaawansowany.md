@@ -543,4 +543,33 @@ lub śledzenie wysyłania
 - local storage - lepszy sposob na zapis danych klienta (po stronie klienta), jezeli nie ma potrzeby wyslac ich za kazdym razem do serwera
 
 
+## Strict mode
+
+- użycie
+
+         "use strict";
+
+- uruchomienie innych reguł poprawności kodu js, dodaje większe bezpieczeństwo kodu js
+
+- nie są przypisywane domyślnie zmienne do window, 
+        
+## Minifikacja i konkatenacja skryptów
+
+- www: jscompress.com
+
+- automatycznie: grunt
+
+## Lintery
+
+- testowanie zgodności poprawności kodu js
+
+- www: www.jslint.com
+
+- lepsze narzędzie: jshint.com  - nie jest tak restrykcyjne jak jslint
+
+## Delegacja zdarzeń DOM
+
+
+## Triki
+
 
