@@ -600,7 +600,51 @@ lub śledzenie wysyłania
 
 ### wyłączanie arkusza stylów
 
+- dodanie id'ka do 
 
+        <link .... id="theme">
+
+        var theme = document.query...
+        button.onclick = function(){
+             theme.setAttribute("disabled", "disabled");
+             // theme.setAttribute("media", "none");
+        };
+
+
+### Wysyłanie informacji bez użycia AJAX 
+
+- przesyłanie danych przez obrazek - żądanie GET do serwera
+
+        var resolution = windom.screen.width + "x" + window.screen.height
+
+
+### wyświetlanie powiadomień w tytule strony
+
+### tworzenie kopii obiektu
+
+        var personCopy = JSON.parse(JSON.stringify(person));
+
+### kodowanie base64
+
+- uzycie
+
+        var encoded = window.btoa(str);
+        var decoded = window.atob(encoded);
+
+**jezeli dodajemy jakies parametry w stringu url zawszeu uzywaj funkcji encodeURIComponent()**
+
+### usuwanie elementu tablicy
+
+- uzycie - modyfikuje, nie zwraca zmodyfikowanej tablicy
+
+        arr.splice(1,1)
+
+        function removeElem(arr,i){
+            arr.aplice(i,1);
+        }
+
+        removeElem(arr,2)
+        
         
 
 
