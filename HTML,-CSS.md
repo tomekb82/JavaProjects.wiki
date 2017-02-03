@@ -304,3 +304,9 @@ div + pL wez kolejny,pojedynczy element po div p
 div ~ p - wez kolejne nastepne po div p
 
 http://jsfiddle.net/
+
+
+
+- testowanie
+
+Adobe Shadow - umożliwia w trybie live podgląd strony na różnych sprzętowych urzadzeniach, robienie screenshootow ze sparowanych urzadzen, podlaczenie do konkrentego urzadzenia i podglad stylow/debug
