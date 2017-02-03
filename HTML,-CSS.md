@@ -319,3 +319,15 @@ http://jsfiddle.net/
 - testowanie
 
 **Adobe Shadow** - umożliwia w trybie live podgląd strony na różnych sprzętowych urzadzeniach, robienie screenshootow ze sparowanych urzadzen, podlaczenie do konkrentego urzadzenia i podglad stylow/debug
+
+
+- skalowalne guziki - robimy w CSS zamiast przez wklejanie bitmap,gdzie po powiekszeniu stracimy na jakości
+
+- osadzanie pliku SVG na stronie
+
+<embed src="obraz.svg" width="62" height"76" type="image/svg+xml">
+<object data= ...>
+<iframe src=  ..>
+
+-
+
