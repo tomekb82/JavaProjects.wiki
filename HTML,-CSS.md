@@ -291,6 +291,8 @@ margin-right: -3reml
 
 - ikony www: http://iconmonstr.com/  , www.iconfinder.com,  http://tympanus.net
 
+- ikony : https://css-tricks.com/flat-icons-icon-fonts/
+
 - weryfikacja HTML + CSS
 
 - CSS3
@@ -309,4 +311,4 @@ http://jsfiddle.net/
 
 - testowanie
 
-Adobe Shadow - umożliwia w trybie live podgląd strony na różnych sprzętowych urzadzeniach, robienie screenshootow ze sparowanych urzadzen, podlaczenie do konkrentego urzadzenia i podglad stylow/debug
+**Adobe Shadow** - umożliwia w trybie live podgląd strony na różnych sprzętowych urzadzeniach, robienie screenshootow ze sparowanych urzadzen, podlaczenie do konkrentego urzadzenia i podglad stylow/debug
