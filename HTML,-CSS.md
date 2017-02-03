@@ -157,6 +157,11 @@ przez @media queries
 `}`
 
 
+ - media Query - pixel ratio
+
+@media all and (-webkit-min-device-pixel-ratio: 2){
+
+}
 
 - menu:
 
