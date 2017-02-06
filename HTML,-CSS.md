@@ -335,7 +335,7 @@ https://html5boilerplate.com/
 
 http://phonegap.com/
 
-http://jquerymobile.com/
+http://jquerymobile.com/ - korzystaj z narzędzia ThemeRoller
 
 https://www.sencha.com/
 
