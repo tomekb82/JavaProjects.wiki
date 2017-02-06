@@ -333,7 +333,7 @@ http://jsfiddle.net/
 
 https://html5boilerplate.com/
 
-http://phonegap.com/
+http://phonegap.com/ - rejestracja na build.phonegap.com - budowanie aplikacji z HTML na natywną aplikację
 
 http://jquerymobile.com/ - korzystaj z narzędzia ThemeRoller
 
