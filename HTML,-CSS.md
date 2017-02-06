@@ -329,5 +329,16 @@ http://jsfiddle.net/
 <object data= ...>
 <iframe src=  ..>
 
--
+## frameworki HTML-CSS
+
+https://html5boilerplate.com/
+
+http://phonegap.com/
+
+http://jquerymobile.com/
+
+https://www.sencha.com/
+
+http://responsejs.com/
+
 
