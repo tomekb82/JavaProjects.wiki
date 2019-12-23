@@ -1,5 +1,5 @@
 
-json formatter: http://jsonformatter.curiousconcept.com/
+json formatter: http://jsonformatter.curiousconcept.com/ or https://jsonformatter.org
 
 JSONObject obj = new JSONObject();
 
